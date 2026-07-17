@@ -1,0 +1,4198 @@
+{
+  "site": {
+    "name": "FDN",
+    "legalName": "Future Dimensions National LLC",
+    "arabicLegalName": "أبعاد المستقبل الوطنية ش.م.م",
+    "title": "FDN — Future Dimensions National LLC",
+    "description": "A proudly Omani company delivering integrated industrial, infrastructure, energy, and operational support solutions across the Sultanate of Oman.",
+    "tagline": "Integrated Industrial & Energy Solutions",
+    "slogan": "Where the Future Begins",
+    "footerTagline": "Building Sustainable Industrial & Energy Solutions for the Future",
+    "email": "future.dimensions@outlook.com",
+    "phone": "+968 90984077",
+    "address": "Bousher, Muscat, Sultanate of Oman"
+  },
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact",
+    "overview": "Overview",
+    "company": "Company",
+    "vision": "Vision",
+    "mission": "Mission",
+    "values": "Values",
+    "history": "History",
+    "allServices": "All Services",
+    "offices": "Offices",
+    "requestProposal": "Request Proposal",
+    "requestConsultation": "Consultation",
+    "investors": "Investors",
+    "faq": "FAQ",
+    "press": "Press",
+    "events": "Events",
+    "publications": "Publications",
+    "insights": "Insights",
+    "mediaGallery": "Media Gallery",
+    "industries": "Industries",
+    "whyFdn": "Why FDN",
+    "news": "News",
+    "partners": "Partners",
+    "oilGasFieldSupport": "Oil & Gas Services",
+    "trainingWorkforce": "Training & Academic Services",
+    "infrastructureSupport": "Construction & Infrastructure",
+    "technologyInnovation": "Technology Solutions",
+    "sustainabilityInnovation": "Green Suburb & Sustainability Projects",
+    "hseQuality": "HSE & Quality",
+    "operationalReadiness": "Logistics & Supply Chain",
+    "careers": "Careers",
+    "divisions": "Services",
+    "buildingManagement": "Building Management & Maintenance",
+    "chairman": "Chairman's Message",
+    "leadership": "Leadership",
+    "certifications": "Certifications",
+    "allProjects": "All Projects",
+    "industrialComplex": "Industrial Complex Muscat",
+    "wellControlAcademy": "Well Control Training Academy",
+    "facilityManagementPortfolio": "Facility Management Portfolio",
+    "manpowerSupply": "Manpower Supply & Workforce Solutions",
+    "greenSuburbs": "Green Suburbs"
+  },
+  "footer": {
+    "explore": "Explore",
+    "services": "Services",
+    "about": "Company",
+    "contact": "Contact",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© {year} Future Dimensions National LLC. All rights reserved.",
+    "followUs": "Follow Us",
+    "getInTouch": "Get In Touch"
+  },
+  "common": {
+    "home": "Home",
+    "contact": "Contact Us",
+    "tryAgain": "Try again",
+    "learnMore": "Learn more",
+    "explore": "Explore",
+    "viewAll": "View All",
+    "readMore": "Read more",
+    "readArticle": "Read article",
+    "scroll": "Scroll",
+    "error": "Something went wrong",
+    "errorDescription": "An unexpected error occurred. Please try again or contact support if the problem persists.",
+    "skipToContent": "Skip to main content",
+    "viewOpenPositions": "View Open Positions",
+    "all": "All",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "download": "Download",
+    "share": "Share",
+    "search": "Search",
+    "close": "Close",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "breadcrumb": "Breadcrumb",
+    "loadingPage": "Loading page"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Page not found",
+    "description": "The page you are looking for may have been moved, removed, or is temporarily unavailable.",
+    "home": "Return Home",
+    "contact": "Contact Us"
+  },
+  "home": {
+    "hero": {
+      "ctaContact": "Get In Touch",
+      "scroll": "Scroll",
+      "ctaServices": "Our Services",
+      "ctaIndustries": "Explore Industries",
+      "ctaDivisions": "Our Services"
+    },
+    "heroLabels": {
+      "oil-gas": "Oil & Gas",
+      "infrastructure": "Infrastructure",
+      "training": "Training",
+      "technology": "Technology",
+      "energy": "Energy"
+    },
+    "about": {
+      "eyebrow": "About the Company",
+      "title": "A proudly Omani industrial and energy solutions company",
+      "description": "Future Dimensions National LLC is a proudly Omani company, established in 2025 with a strategic mandate to deliver integrated industrial, infrastructure, energy, and operational support solutions across multiple high-value sectors.",
+      "yearsLabel": "Established in Muscat, Oman"
+    },
+    "timeline": [
+      {
+        "year": "2025",
+        "title": "Foundation",
+        "description": "Company established in Muscat, Oman. Core service lines launched across oil and gas, training, and infrastructure support."
+      },
+      {
+        "year": "2026",
+        "title": "Expansion",
+        "description": "Expansion of training division and strategic technology partnerships. Vendor registration with major operators."
+      },
+      {
+        "year": "2027",
+        "title": "Regional Development",
+        "description": "Regional capability development and pursuit of multi-year framework agreements with energy and infrastructure clients."
+      },
+      {
+        "year": "2030+",
+        "title": "Regional Leadership",
+        "description": "Established regional industrial solutions provider, recognised across the GCC for reliability, innovation, and sustainable growth."
+      }
+    ],
+    "divisions": {
+      "eyebrow": "Services",
+      "title": "Our main sectors",
+      "description": "Eight focused services, designed to support your work from planning through delivery.",
+      "explore": "Explore"
+    },
+    "divisionItems": {
+      "oil-gas-field-support": {
+        "title": "Oil & Gas Services",
+        "description": "End-to-end support for the oil & gas industry."
+      },
+      "training-workforce-development": {
+        "title": "Training & Academic Services",
+        "description": "Empowering talent through quality training and education."
+      },
+      "infrastructure-operational-support": {
+        "title": "Construction & Infrastructure",
+        "description": "Delivering quality construction and infrastructure solutions."
+      },
+      "technology-innovation": {
+        "title": "Technology Solutions",
+        "description": "Innovative IT solutions driving digital transformation."
+      },
+      "sustainability-innovation": {
+        "title": "Green Suburb & Sustainability Projects",
+        "description": "Building a sustainable future for communities and environment."
+      },
+      "operational-readiness": {
+        "title": "Logistics & Supply Chain",
+        "description": "Efficient logistics and supply chain solutions ensuring seamless operations and timely delivery."
+      },
+      "building-management": {
+        "title": "Building Management & Maintenance",
+        "description": "Reliable maintenance and facility management services."
+      },
+      "manpower-supply": {
+        "title": "Manpower Supply & Workforce Solutions",
+        "description": "Providing skilled manpower and workforce solutions tailored to your needs."
+      }
+    },
+    "projects": {
+      "eyebrow": "Featured Projects",
+      "title": "Landmark work across Oman",
+      "viewAll": "View All Projects",
+      "all": "All"
+    },
+    "industries": {
+      "eyebrow": "Industries We Serve",
+      "title": "Support shaped around the work",
+      "description": "Explore the areas where FDN is developing practical service capability for industrial sites, facilities, projects, and field teams in Oman.",
+      "learnMore": "Learn more",
+      "viewAll": "View All Industries"
+    },
+    "industryItems": {
+      "technology-solutions": {
+        "title": "Technology Solutions",
+        "description": "Innovative IT solutions driving digital transformation."
+      },
+      "logistics-supply-chain": {
+        "title": "Logistics & Supply Chain",
+        "description": "Efficient logistics and supply chain solutions ensuring seamless operations and timely delivery."
+      },
+      "training-academic-services": {
+        "title": "Training & Academic Services",
+        "description": "Empowering talent through quality training and education."
+      },
+      "green-suburb-sustainability": {
+        "title": "Green Suburb & Sustainability Projects",
+        "description": "Building a sustainable future for communities and environment."
+      },
+      "building-management-maintenance": {
+        "title": "Building Management & Maintenance",
+        "description": "Reliable maintenance and facility management services."
+      },
+      "manpower-workforce-solutions": {
+        "title": "Manpower Supply & Workforce Solutions",
+        "description": "Providing skilled manpower and workforce solutions tailored to your needs."
+      },
+      "oil-gas-services": {
+        "title": "Oil & Gas Services",
+        "description": "End-to-end support for the oil & gas industry."
+      },
+      "construction-infrastructure": {
+        "title": "Construction & Infrastructure",
+        "description": "Delivering quality construction and infrastructure solutions."
+      }
+    },
+    "statistics": {
+      "eyebrow": "By The Numbers",
+      "title": "Committed to Oman's industrial future"
+    },
+    "statLabels": {
+      "Year Established": "Year Established",
+      "Sectors Served": "Sectors Served",
+      "Omani Owned": "Omani Owned"
+    },
+    "why": {
+      "eyebrow": "How We Work",
+      "title": "A practical approach from the start"
+    },
+    "whyItems": {
+      "01": {
+        "title": "Professional Business Approach",
+        "description": "We start with a clear scope, direct communication, and a delivery plan you can review."
+      },
+      "02": {
+        "title": "Commitment to Safety & Quality",
+        "description": "Safety and quality guide the way we prepare, communicate, and deliver each assignment."
+      },
+      "03": {
+        "title": "Flexible Operational Support",
+        "description": "We shape support around the site, timeline, skills, and responsibilities required."
+      },
+      "04": {
+        "title": "Multi-Sector Capability",
+        "description": "Our offering connects industrial operations, facilities, workforce support, technology, and training."
+      }
+    },
+    "partners": {
+      "eyebrow": "Strategic Partnership",
+      "title": "Partnerships built on shared objectives and lasting value"
+    },
+    "news": {
+      "eyebrow": "News & Insights",
+      "title": "Perspectives from the field",
+      "description": "Updates on FDN, its service development, and relevant industrial topics in Oman.",
+      "viewAll": "View All News",
+      "readArticle": "Read article"
+    },
+    "careers": {
+      "eyebrow": "Careers",
+      "title": "Build your career with FDN",
+      "description": "Join a proudly Omani team delivering integrated industrial, infrastructure, and energy solutions across the Sultanate of Oman.",
+      "viewAll": "View Open Positions"
+    },
+    "careerStatLabels": {
+      "Employees Worldwide": "Employees Worldwide",
+      "Countries": "Countries",
+      "Open Positions": "Open Positions",
+      "Employee Satisfaction": "Employee Satisfaction"
+    },
+    "contact": {
+      "eyebrow": "Contact Us",
+      "title": "We welcome your enquiry",
+      "description": "Our team is available to discuss operational requirements, explore partnership opportunities, or provide further information about our service capabilities.",
+      "cta": "Email Us",
+      "profile": "Full Contact Page",
+      "companyLabel": "Company",
+      "addressLabel": "Address",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "hoursLabel": "Business Hours",
+      "hours": "Sunday – Thursday, 8:00 AM – 5:00 PM"
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "Integrated capabilities for complex operational requirements",
+      "description": "Future Dimensions National LLC delivers professional services across oil and gas field support, training, infrastructure, technology, sustainability, HSE, and operational readiness.",
+      "explore": "Explore"
+    },
+    "competitiveAdvantages": {
+      "eyebrow": "Our Approach",
+      "title": "Focused on clear, responsible delivery",
+      "description": "FDN is building its service model around clear commitments, careful preparation, and accountable coordination.",
+      "items": {
+        "long-term-partnerships": {
+          "title": "Clear Working Relationships",
+          "description": "We listen carefully to client requirements and build each engagement on clear, workable expectations."
+        },
+        "reliable-delivery": {
+          "title": "Responsible Delivery",
+          "description": "We use defined responsibilities, regular coordination, and transparent reporting to keep work aligned with the agreed scope."
+        },
+        "local-global": {
+          "title": "Rooted in Oman",
+          "description": "We structure our work around the site requirements, client procedures, and applicable regulations."
+        },
+        "agile-responsive": {
+          "title": "Close to the Work",
+          "description": "As a focused company, we keep communication close to the work and respond as requirements develop."
+        }
+      }
+    },
+    "strategicPartnership": {
+      "eyebrow": "Strategic Partnership",
+      "title": "Our strategic partnership approach",
+      "description": "True partnerships built on shared objectives, mutual transparency, and lasting value."
+    },
+    "omanCommitment": {
+      "eyebrow": "Our Commitment to Oman",
+      "title": "Investing in Oman's industrial future"
+    },
+    "roadmap": {
+      "eyebrow": "Looking Ahead",
+      "title": "Growing with purpose"
+    },
+    "companyFacts": {
+      "eyebrow": "Company Information",
+      "title": "Corporate facts",
+      "description": "Corporate information for vendor registration, partnership due diligence, and client onboarding."
+    }
+  },
+  "pages": {
+    "about": {
+      "title": "About",
+      "description": "About Future Dimensions National LLC — company overview, vision, mission, values, and future roadmap."
+    },
+    "company": {
+      "title": "Company Information",
+      "description": "Corporate facts, registration details, and company information for Future Dimensions National LLC.",
+      "hero": {
+        "eyebrow": "Company Overview",
+        "title": "An Omani company building practical service capability",
+        "description": "FDN supports industrial, infrastructure, energy, facility, workforce, and operational requirements through clear scopes and responsible coordination.",
+        "imageAlt": "FDN industrial operations in Oman"
+      }
+    },
+    "chairmanMessage": {
+      "title": "Chairman's Message",
+      "description": "A message from the Chairman of Future Dimensions National LLC — vision, values, and commitment to stakeholders."
+    },
+    "leadership": {
+      "title": "Leadership",
+      "description": "Professional teams guiding Future Dimensions National LLC across integrated industrial and energy services in Oman."
+    },
+    "vision": {
+      "title": "Vision",
+      "description": "The vision of Future Dimensions National LLC — a trusted integrated industrial and infrastructure solutions provider in Oman and the region."
+    },
+    "mission": {
+      "title": "Mission",
+      "description": "The mission of Future Dimensions National LLC — efficient, value-driven industrial and operational solutions."
+    },
+    "values": {
+      "title": "Core Values",
+      "description": "Integrity, Excellence, Safety, Innovation, Sustainability, and Partnership — the principles that guide Future Dimensions National LLC."
+    },
+    "history": {
+      "title": "Future Roadmap",
+      "description": "The strategic direction and growth trajectory of Future Dimensions National LLC from 2025 to 2030 and beyond."
+    },
+    "certifications": {
+      "title": "Certifications",
+      "description": "Certifications and compliance standards of Future Dimensions National LLC — ISO, cybersecurity, quality, and training."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Explore Future Dimensions National LLC services — oil and gas field support, training, infrastructure, technology, sustainability, HSE, and operational readiness."
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Explore Future Dimensions National LLC portfolio — landmark projects across oil and gas, training, infrastructure, and facility management in Oman."
+    },
+    "news": {
+      "title": "News",
+      "description": "Latest news, announcements, and insights from Future Dimensions National LLC."
+    },
+    "careers": {
+      "title": "Careers",
+      "description": "Join Future Dimensions National LLC — explore open positions, company culture, benefits, and apply to build Oman's industrial future."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact Future Dimensions National LLC in Bousher, Muscat. Phone +968 90984077, future.dimensions@outlook.com."
+    },
+    "media": {
+      "title": "Media Gallery",
+      "description": "Photos and videos from Future Dimensions National LLC — offices, events, projects, and team."
+    },
+    "press": {
+      "title": "Press",
+      "description": "Press releases, media kits, and contacts for Future Dimensions National LLC."
+    },
+    "events": {
+      "title": "Events",
+      "description": "Upcoming and past events from Future Dimensions National LLC — conferences, workshops, and webinars."
+    },
+    "publications": {
+      "title": "Publications",
+      "description": "Download reports, whitepapers, brochures, and annual reports from Future Dimensions National LLC."
+    },
+    "insights": {
+      "title": "Insights",
+      "description": "Thought leadership on AI, technology, cybersecurity, energy, and digital transformation from Future Dimensions National LLC."
+    },
+    "partners": {
+      "title": "Partners",
+      "description": "Partner with Future Dimensions National LLC. Strategic, technology, government, and academic partnerships with global market access and co-delivery programs."
+    },
+    "investors": {
+      "title": "Investors",
+      "description": "Investor relations for Future Dimensions National LLC. Corporate overview, investment opportunities, financial documents, and investor contact."
+    },
+    "faq": {
+      "title": "FAQ",
+      "description": "Frequently asked questions about Future Dimensions National LLC — services, projects, careers, partnerships, and investor relations."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Privacy policy for Future Dimensions National LLC — how we collect, use, and protect your personal information.",
+      "hero": {
+        "eyebrow": "Legal",
+        "title": "Privacy Policy",
+        "description": "How Future Dimensions Network collects, uses, and safeguards your personal information.",
+        "imageAlt": "FDN corporate governance and compliance"
+      }
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "description": "Terms of service for Future Dimensions National LLC website and digital platforms.",
+      "hero": {
+        "eyebrow": "Legal",
+        "title": "Terms of Service",
+        "description": "Terms governing your use of the FDN website and digital services.",
+        "imageAlt": "FDN legal and corporate standards"
+      }
+    },
+    "requestConsultation": {
+      "title": "Request Consultation",
+      "description": "Schedule a consultation with Future Dimensions National LLC experts. Choose your service, meeting type, preferred date, and location — online or onsite."
+    },
+    "requestProposal": {
+      "title": "Request for Proposal",
+      "description": "Submit a request for proposal to Future Dimensions National LLC. Multi-step form for company details, project scope, budget, timeline, and attachments."
+    },
+    "offices": {
+      "title": "Offices",
+      "description": "Explore Future Dimensions National LLC offices — headquartered in Muscat, Oman, with regional partnerships across the GCC."
+    },
+    "industries": {
+      "title": "Industries We Serve",
+      "description": "The industries Future Dimensions National LLC serves across Oman's industrial and commercial landscape.",
+      "eyebrow": "Industries"
+    }
+  },
+  "content": {
+    "about": {
+      "hero": {
+        "eyebrow": "About FDN",
+        "title": "Where the Future Begins",
+        "description": "Future Dimensions National LLC is a proudly Omani company delivering integrated industrial, infrastructure, energy, and operational support solutions across the Sultanate of Oman.",
+        "imageAlt": "Future Dimensions National LLC industrial operations in Oman"
+      },
+      "images": {
+        "story": "FDN corporate team collaborating in a modern office",
+        "chairman": "Portrait of {name}, {title}",
+        "leader": "{name}, {title}",
+        "company": "FDN building and facility management operations in Muscat, Oman",
+        "mission": "FDN team collaborating on enterprise solutions",
+        "history": "Historical view of FDN corporate growth and global expansion"
+      },
+      "ui": {
+        "certificationsIntro": "FDN maintains rigorous certifications across quality management, cybersecurity, environmental standards, and professional training — ensuring excellence in every engagement.",
+        "since": "Since {year}",
+        "visionMissionEyebrow": "Vision & Mission",
+        "visionMissionTitle": "Purpose that drives every decision",
+        "missionObjectivesEyebrow": "Strategic Objectives",
+        "missionObjectivesTitle": "How we deliver on our promise",
+        "missionActionEyebrow": "In Action",
+        "missionActionTitle": "Mission-driven delivery",
+        "missionActionDescription": "Every project, partnership, and investment reflects our commitment to integrated excellence — combining technology, energy, infrastructure, and human capital into solutions that transform nations.",
+        "companyOverviewEyebrow": "Company Overview",
+        "highlightsEyebrow": "At a Glance",
+        "highlightsTitle": "Building Management & Facility Management Solutions",
+        "chairmanEyebrow": "Chairman's Message",
+        "departmentsEyebrow": "Organization",
+        "departmentsTitle": "Departments & teams",
+        "linkedin": "LinkedIn",
+        "linkedinAria": "{name} on LinkedIn",
+        "timelineAria": "Company timeline"
+      },
+      "story": {
+        "eyebrow": "Our Story",
+        "title": "A trusted partner for building and facility management in Oman",
+        "description": "Future Dimensions National LLC delivers end-to-end property management solutions across Muscat and Oman — combining preventive maintenance, security, cleaning, manpower outsourcing, and digital service platforms for building owners who demand performance, reliability, and transparency.",
+        "paragraphs": [
+          "From commercial towers and residential complexes to industrial facilities, we serve as the single trusted partner for property owners seeking operational excellence and round-the-clock support.",
+          "Our integrated approach brings disciplined maintenance coordination, professional on-site teams, and online complaint management together — so every property runs safely, efficiently, and transparently."
+        ]
+      },
+      "stats": {
+        "eyebrow": "By The Numbers",
+        "title": "Scale that speaks for itself",
+        "labels": {
+          "Year Established": "Year Established",
+          "Sectors Served": "Sectors Served",
+          "Omani Owned": "Omani Owned"
+        }
+      },
+      "timeline": {
+        "eyebrow": "Our Journey",
+        "title": "Two decades of milestones",
+        "items": [
+          {
+            "year": "2025",
+            "title": "Foundation",
+            "description": "Company established in Muscat, Oman. Core service lines launched across oil and gas, training, and infrastructure support."
+          },
+          {
+            "year": "2026",
+            "title": "Expansion",
+            "description": "Expansion of training division and strategic technology partnerships. Vendor registration with major operators."
+          },
+          {
+            "year": "2027",
+            "title": "Regional Development",
+            "description": "Regional capability development and pursuit of multi-year framework agreements with energy and infrastructure clients."
+          },
+          {
+            "year": "2030+",
+            "title": "Regional Leadership",
+            "description": "Established regional industrial solutions provider, recognised across the GCC for reliability, innovation, and sustainable growth."
+          }
+        ]
+      },
+      "vision": {
+        "headline": "Our Vision",
+        "subheadline": "Our Vision",
+        "description": "To become a trusted integrated industrial and infrastructure solutions provider in Oman and the region, recognised for reliability, operational performance, and sustainable growth. We aspire to be the partner of choice for energy and industrial clients who demand quality, consistency, and a forward-thinking approach to complex operational challenges.",
+        "pillars": [
+          {
+            "title": "Industrial Solutions",
+            "description": "Comprehensive industrial support services tailored to Oman's energy and manufacturing sectors."
+          },
+          {
+            "title": "Infrastructure Support",
+            "description": "End-to-end infrastructure readiness, coordination, and project assistance services."
+          },
+          {
+            "title": "Energy Services",
+            "description": "Specialised operational and field support for oil, gas, and utility-sector clients."
+          },
+          {
+            "title": "Operational Excellence",
+            "description": "Process-driven delivery models focused on reliability, safety, and efficiency."
+          },
+          {
+            "title": "Future-Focused Growth",
+            "description": "Strategic capability expansion aligned with Oman Vision 2040 and national development goals."
+          }
+        ]
+      },
+      "mission": {
+        "headline": "Our Mission",
+        "subheadline": "Our Mission",
+        "description": "To deliver efficient and value-driven industrial and operational solutions through professionalism, safety, innovation, and a strong commitment to quality and client satisfaction. We achieve this by investing in our people, embracing technology, and maintaining the highest standards of operational integrity across all engagements.",
+        "closing": "Every project we undertake reflects our dedication to building long-term trust with clients, regulators, and industry partners alike.",
+        "objectives": [
+          {
+            "title": "Industrial Solutions",
+            "description": "Comprehensive industrial support services tailored to Oman's energy and manufacturing sectors."
+          },
+          {
+            "title": "Infrastructure Support",
+            "description": "End-to-end infrastructure readiness, coordination, and project assistance services."
+          },
+          {
+            "title": "Energy Services",
+            "description": "Specialised operational and field support for oil, gas, and utility-sector clients."
+          },
+          {
+            "title": "Operational Excellence",
+            "description": "Process-driven delivery models focused on reliability, safety, and efficiency."
+          },
+          {
+            "title": "Future-Focused Growth",
+            "description": "Strategic capability expansion aligned with Oman Vision 2040 and national development goals."
+          }
+        ]
+      },
+      "values": {
+        "eyebrow": "Our Values",
+        "title": "The principles that guide every decision",
+        "items": [
+          {
+            "id": "integrity",
+            "title": "Integrity",
+            "description": "We uphold the highest ethical standards in all business dealings, maintaining transparency, honesty, and accountability with every client and partner."
+          },
+          {
+            "id": "excellence",
+            "title": "Excellence",
+            "description": "We are relentlessly committed to delivering superior quality in every service we provide, continuously raising the bar for performance and professionalism."
+          },
+          {
+            "id": "safety",
+            "title": "Safety",
+            "description": "Safety is non-negotiable. We prioritise the well-being of our workforce, clients, and communities in every operational decision we make."
+          },
+          {
+            "id": "innovation",
+            "title": "Innovation",
+            "description": "We embrace new technologies, modern methodologies, and creative thinking to solve complex industrial and operational challenges efficiently."
+          },
+          {
+            "id": "sustainability",
+            "title": "Sustainability",
+            "description": "We are committed to responsible operations that protect the environment and contribute positively to Oman's sustainable economic development."
+          },
+          {
+            "id": "partnership",
+            "title": "Partnership",
+            "description": "We believe in building long-term collaborative relationships founded on mutual respect, shared objectives, and consistent value creation."
+          }
+        ]
+      },
+      "chairman": {
+        "name": "Future Dimensions National LLC",
+        "title": "Management",
+        "greeting": "Dear Partners and Stakeholders,",
+        "paragraphs": [
+          "Future Dimensions National LLC is more than a commercial enterprise — we are a proud Omani company with a deep and genuine commitment to the growth, prosperity, and development of the Sultanate of Oman. Our work is aligned with the national objectives outlined in Oman Vision 2040, and we see ourselves as active contributors to the diversification of Oman's economy and the development of its human capital.",
+          "We are committed to Omanisation — to developing and empowering Omani professionals with the skills, qualifications, and opportunities they need to thrive in a competitive industrial and energy landscape. Every training programme we deliver, every partnership we build, and every project we execute is an investment in Oman's future and in the communities that make our work possible.",
+          "Future Dimensions National LLC is built for the long term — for clients who want a partner that grows with them, adapts with the market, and remains committed to excellence regardless of the challenge."
+        ],
+        "closing": "With sincere regards,",
+        "signature": "Future Dimensions National LLC",
+        "signatureTitle": "Management"
+      },
+      "ceo": {
+        "quote": "We deliver efficient and value-driven industrial and operational solutions through professionalism, safety, innovation, and a strong commitment to quality and client satisfaction.",
+        "name": "Future Dimensions National LLC",
+        "title": "Management"
+      },
+      "leadership": {
+        "eyebrow": "Leadership",
+        "title": "Executive Team",
+        "description": "Leaders driving innovation and growth",
+        "team": [],
+        "departments": []
+      },
+      "certifications": {
+        "eyebrow": "Certifications",
+        "title": "Standards & Compliance",
+        "items": [
+          {
+            "id": "hse",
+            "title": "HSE Excellence",
+            "category": "Health, Safety & Environment",
+            "description": "Health, Safety, and Environment excellence embedded in every operational decision and service delivery."
+          },
+          {
+            "id": "quality",
+            "title": "Quality Assurance",
+            "category": "Quality",
+            "description": "Rigorous quality assurance processes ensuring consistent delivery excellence across all operations."
+          },
+          {
+            "id": "training",
+            "title": "Workforce Development",
+            "category": "Training",
+            "description": "Internationally accredited and locally relevant competency programmes for industrial and energy professionals."
+          },
+          {
+            "id": "compliance",
+            "title": "Omani Commercial Compliance",
+            "category": "Compliance",
+            "description": "Fully registered and compliant with Omani commercial regulations for government and private sector engagements."
+          }
+        ]
+      },
+      "awards": {
+        "eyebrow": "Awards & Recognition",
+        "title": "Industry recognition",
+        "items": []
+      },
+      "companyOverview": {
+        "headline": "About the Company",
+        "description": "Future Dimensions National LLC is a proudly Omani company, established in 2025 with a strategic mandate to deliver integrated industrial, infrastructure, energy, and operational support solutions across multiple high-value sectors. Headquartered in Muscat, the Sultanate of Oman, the company was founded on a commitment to professional excellence, long-term client partnerships, and sustainable growth within Oman's rapidly evolving industrial and energy landscape.",
+        "highlights": [
+          {
+            "label": "Industrial Solutions",
+            "value": "Comprehensive industrial support services tailored to Oman's energy and manufacturing sectors."
+          },
+          {
+            "label": "Infrastructure Support",
+            "value": "End-to-end infrastructure readiness, coordination, and project assistance services."
+          },
+          {
+            "label": "Energy Services",
+            "value": "Specialised operational and field support for oil, gas, and utility-sector clients."
+          },
+          {
+            "label": "Operational Excellence",
+            "value": "Process-driven delivery models focused on reliability, safety, and efficiency."
+          },
+          {
+            "label": "Future-Focused Growth",
+            "value": "Strategic capability expansion aligned with Oman Vision 2040 and national development goals."
+          }
+        ]
+      },
+      "explore": {
+        "eyebrow": "Explore",
+        "title": "Discover FDN",
+        "links": [
+          {
+            "href": "/company",
+            "label": "Company Profile",
+            "description": "Corporate facts and registration details"
+          },
+          {
+            "href": "/vision",
+            "label": "Vision",
+            "description": "Our vision for Oman and the region"
+          },
+          {
+            "href": "/mission",
+            "label": "Mission",
+            "description": "Our purpose and operational commitment"
+          },
+          {
+            "href": "/values",
+            "label": "Values",
+            "description": "The principles that guide every decision"
+          },
+          {
+            "href": "/history",
+            "label": "Future Roadmap",
+            "description": "Strategic direction from 2025 to 2030 and beyond"
+          },
+          {
+            "href": "/certifications",
+            "label": "Certifications",
+            "description": "HSE, quality, and compliance standards"
+          },
+          {
+            "href": "/services",
+            "label": "Services",
+            "description": "Integrated industrial and energy capabilities"
+          },
+          {
+            "href": "/contact",
+            "label": "Contact",
+            "description": "Start a conversation with our team"
+          }
+        ]
+      },
+      "history": {
+        "eyebrow": "Future Roadmap",
+        "title": "Built for the long term",
+        "description": "Our strategic direction and growth trajectory from 2025 to 2030 and beyond."
+      }
+    },
+    "services": {
+      "hero": {
+        "eyebrow": "Services",
+        "title": "Integrated services for buildings and operations across Oman",
+        "description": "From building management and facility care to oil and gas support, training, infrastructure, technology, sustainability, HSE, and operational readiness — FDN delivers in Muscat and across the Sultanate."
+      },
+      "building-management": {
+        "title": "Building Management & Maintenance",
+        "shortTitle": "Building Management",
+        "eyebrow": "Service",
+        "tagline": "Complete care for your building, every day, all day.",
+        "description": "We deliver comprehensive building management and maintenance services that ensure safety, efficiency, and comfort for everyone.",
+        "overview": {
+          "headline": "Complete care for your building, every day, all day.",
+          "paragraphs": [
+            "We deliver comprehensive building management and maintenance services that ensure safety, efficiency, and comfort for everyone.",
+            "From preventive maintenance and 24/7 technical support to cleaning, HVAC care, safety compliance, and energy management — FDN keeps every property running reliably with expert teams and tailored solutions."
+          ]
+        },
+        "capabilities": [
+          {
+            "title": "Preventive Maintenance",
+            "description": "Prevent issues before they happen with scheduled inspections and proactive technical care."
+          },
+          {
+            "title": "24/7 Technical Support",
+            "description": "We're always here when you need us — round-the-clock response for urgent building issues."
+          },
+          {
+            "title": "Cleaning & Housekeeping",
+            "description": "Maintaining cleanliness and hygiene standards across every property type."
+          },
+          {
+            "title": "HVAC Maintenance",
+            "description": "Ensuring comfort through efficient climate control and reliable system upkeep."
+          },
+          {
+            "title": "Safety & Compliance",
+            "description": "Ensuring all systems meet regulations and standards for occupants and operators."
+          },
+          {
+            "title": "Energy Management",
+            "description": "Optimizing energy use and reducing costs without compromising comfort or performance."
+          }
+        ],
+        "benefits": [
+          {
+            "title": "Reliable Service, Every Time",
+            "description": "Consistent, disciplined delivery you can depend on — day after day, property after property."
+          },
+          {
+            "title": "Expert Teams, Trusted by Many",
+            "description": "Skilled technicians, operators, and support staff trusted by building owners across Muscat and Oman."
+          },
+          {
+            "title": "Tailored Solutions for Every Building",
+            "description": "Flexible service models adapted to commercial towers, residential complexes, and industrial facilities."
+          },
+          {
+            "title": "Sustainable Practices, Better Future",
+            "description": "Energy-conscious operations and responsible maintenance that reduce waste and long-term costs."
+          }
+        ],
+        "industries": [
+          {
+            "name": "Industrial Facilities",
+            "description": "Industrial services for facilities throughout Oman."
+          },
+          {
+            "name": "Construction & Engineering",
+            "description": "Project assistance for infrastructure development initiatives."
+          },
+          {
+            "name": "Government Projects",
+            "description": "Compliant services for government entities and national programmes."
+          },
+          {
+            "name": "Facility Management",
+            "description": "Day-to-day management and operational oversight of facilities."
+          }
+        ],
+        "solutions": [
+          {
+            "title": "Preventive Maintenance",
+            "description": "Prevent issues before they happen with proactive technical care."
+          },
+          {
+            "title": "Cleaning & Housekeeping",
+            "description": "Maintaining cleanliness and hygiene standards across your property."
+          },
+          {
+            "title": "HVAC Maintenance",
+            "description": "Ensuring comfort through efficient climate control."
+          }
+        ],
+        "process": [
+          {
+            "step": "01",
+            "title": "Assess & Plan",
+            "description": "Review building systems, occupancy needs, and maintenance priorities."
+          },
+          {
+            "step": "02",
+            "title": "Mobilise Expert Teams",
+            "description": "Deploy trained technical, cleaning, and support personnel on site."
+          },
+          {
+            "step": "03",
+            "title": "Operate & Maintain",
+            "description": "Deliver preventive maintenance, HVAC care, cleaning, and 24/7 technical support."
+          },
+          {
+            "step": "04",
+            "title": "Monitor & Improve",
+            "description": "Track performance, ensure compliance, and optimise energy use over time."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Do you provide 24/7 building support?",
+            "answer": "Yes. Our technical support teams are available around the clock for emergency response, reactive maintenance, and urgent facility issues."
+          },
+          {
+            "question": "What types of buildings do you manage?",
+            "answer": "We support commercial towers, residential complexes, industrial facilities, and institutional properties across Muscat and Oman."
+          },
+          {
+            "question": "Can you handle HVAC and energy management together?",
+            "answer": "Yes. Our building management services include HVAC maintenance, energy optimisation, and compliance monitoring as part of an integrated service model."
+          },
+          {
+            "question": "Do you offer tailored service packages?",
+            "answer": "Every building is different. We tailor maintenance, cleaning, technical support, and compliance services to match your property's size, usage, and operational requirements."
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Technical Support"
+          },
+          {
+            "label": "Preventive Maintenance"
+          },
+          {
+            "label": "Safety & Compliance Focus"
+          },
+          {
+            "label": "Core Service Lines"
+          }
+        ]
+      },
+      "oil-gas-field-support": {
+        "title": "Oil & Gas Services",
+        "shortTitle": "Oil & Gas Solutions",
+        "eyebrow": "Service",
+        "tagline": "Integrated services to support energy projects, operations, and maintenance",
+        "description": "Integrated oil and gas solutions spanning engineering, operations and maintenance, and uncompromising safety and quality standards for Oman's energy sector.",
+        "overview": {
+          "headline": "Committed to energy — building the future",
+          "paragraphs": [
+            "Future Dimensions National LLC delivers integrated oil and gas solutions designed to support energy projects across operations, maintenance, and engineering. Our teams bring field-proven capability to Oman's upstream and downstream environments, combining technical depth with disciplined HSE culture.",
+            "From engineering solutions and operational support to maintenance programmes that protect asset reliability, we help operators keep critical energy infrastructure running safely, efficiently, and on schedule."
+          ]
+        },
+        "capabilities": [
+          {
+            "title": "Operations & Maintenance",
+            "description": "Reliable O&M support that keeps energy facilities productive, safe, and continuously available."
+          },
+          {
+            "title": "Engineering Solutions",
+            "description": "Practical engineering support aligned with the technical demands of oil and gas projects."
+          },
+          {
+            "title": "Safety & Quality Standards",
+            "description": "Uncompromising commitment to safety and quality across every assignment and worksite."
+          },
+          {
+            "title": "Field Operations",
+            "description": "On-site operational support across upstream, production, and midstream facilities throughout Oman."
+          },
+          {
+            "title": "Shutdown & Turnaround Support",
+            "description": "Planning and execution support to minimise downtime during critical maintenance windows."
+          }
+        ],
+        "benefits": [
+          {
+            "title": "Energy-Sector Focus",
+            "description": "Solutions purpose-built for Oman's oil, gas, and energy operators."
+          },
+          {
+            "title": "Safety Without Compromise",
+            "description": "Quality and HSE standards embedded in every mobilisation and work package."
+          },
+          {
+            "title": "Operational Continuity",
+            "description": "Support structured to protect uptime across critical energy assets."
+          },
+          {
+            "title": "Regional Expertise",
+            "description": "Local knowledge combined with international best practices for reliable delivery."
+          }
+        ],
+        "solutions": [
+          {
+            "title": "Engineering Solutions",
+            "description": "Technical engineering support for energy projects and industrial facilities."
+          },
+          {
+            "title": "Operations & Maintenance",
+            "description": "Integrated O&M programmes that protect uptime and asset performance."
+          },
+          {
+            "title": "Oil & Gas Field Support",
+            "description": "Field-ready teams supporting production, maintenance, and operational continuity."
+          }
+        ]
+      },
+      "training-workforce-development": {
+        "title": "Training & Academic Services",
+        "shortTitle": "Oil & Gas Training",
+        "eyebrow": "Service",
+        "tagline": "Advanced training programmes to prepare competencies and develop skills in the oil and gas sector",
+        "description": "Specialised oil and gas training institutes delivering advanced programmes, expert instructors, accredited certificates, and practical simulation-based learning.",
+        "overview": {
+          "headline": "We train today — to lead tomorrow",
+          "paragraphs": [
+            "Future Dimensions National LLC operates specialised training capabilities focused on oil and gas competency development. Our programmes combine modern curricula, expert instructors with deep sector experience, and practical simulation environments — including well control training — to prepare professionals for real operational demands.",
+            "We are committed to safety and quality standards throughout every course, and we issue accredited certificates recognised locally and internationally. Our mission is clear: build today's skills so Oman's industrial workforce can lead tomorrow."
+          ]
+        },
+        "capabilities": [
+          {
+            "title": "Specialised Training Programmes",
+            "description": "Modern, practical curricula that keep pace with oil and gas industry needs."
+          },
+          {
+            "title": "Expert Trainers",
+            "description": "Instructors with extensive experience across oil and gas operations and training environments."
+          },
+          {
+            "title": "Safety & Quality Standards",
+            "description": "Commitment to the highest international standards in training delivery and workplace safety."
+          },
+          {
+            "title": "Accredited Certificates",
+            "description": "Professional certificates recognised locally and internationally."
+          },
+          {
+            "title": "Well Control Training",
+            "description": "IWCF-aligned well control programmes delivered via simulation technology to international standards."
+          }
+        ],
+        "benefits": [
+          {
+            "title": "Industry-Ready Learning",
+            "description": "Programmes designed around the realities of oil and gas operations."
+          },
+          {
+            "title": "Simulation-Based Practice",
+            "description": "Hands-on learning that prepares professionals for complex field scenarios."
+          },
+          {
+            "title": "Recognised Certification",
+            "description": "Accredited pathways that support career progression and client requirements."
+          },
+          {
+            "title": "Future-Ready Workforce",
+            "description": "Preparing today's professionals to lead tomorrow's energy industry."
+          }
+        ],
+        "solutions": [
+          {
+            "title": "Specialised Curricula",
+            "description": "Modern and updated content tailored to the oil and gas industry."
+          },
+          {
+            "title": "Practical Training",
+            "description": "Real simulations and applications in an advanced training environment."
+          },
+          {
+            "title": "Skills Development",
+            "description": "Building competencies and enhancing professional performance for tomorrow's leaders."
+          }
+        ]
+      },
+      "infrastructure-operational-support": {
+        "title": "Construction & Infrastructure",
+        "shortTitle": "Infrastructure Support",
+        "eyebrow": "Service",
+        "tagline": "Reliable infrastructure and operational support",
+        "description": "A full suite of infrastructure and operational support services designed to ensure facilities operate at peak performance and projects are delivered on schedule.",
+        "overview": {
+          "headline": "Infrastructure reliability and operational continuity",
+          "paragraphs": [
+            "Robust infrastructure and reliable operational support are the cornerstones of any successful industrial enterprise. Future Dimensions National LLC provides a full suite of infrastructure and operational support services designed to ensure that facilities operate at peak performance, projects are delivered on schedule, and operational continuity is maintained at all times.",
+            "Our teams bring a disciplined, process-driven approach to facility operations and maintenance coordination, drawing on industry best practices and a thorough understanding of Oman's regulatory and operational environment. We serve as a trusted operational partner for clients seeking to optimise facility performance, reduce downtime, and enhance overall infrastructure reliability."
+          ]
+        },
+        "capabilities": [
+          {
+            "title": "Facility Operations",
+            "description": "Day-to-day management and operational oversight of industrial and commercial facilities."
+          },
+          {
+            "title": "Maintenance Coordination",
+            "description": "Planned and corrective maintenance coordination to extend asset life and ensure operational reliability."
+          },
+          {
+            "title": "Operational Support",
+            "description": "Flexible operational support teams deployable across project sites, facilities, and field locations."
+          },
+          {
+            "title": "Project Assistance",
+            "description": "On-demand project management and coordination assistance for infrastructure development initiatives."
+          }
+        ],
+        "benefits": [
+          {
+            "title": "Peak Performance",
+            "description": "Services designed to ensure facilities operate at peak performance at all times."
+          },
+          {
+            "title": "Operational Continuity",
+            "description": "Maintaining operational continuity through disciplined, process-driven delivery."
+          },
+          {
+            "title": "Infrastructure Readiness",
+            "description": "Rigorous pre-mobilisation planning ensuring teams and resources are fully prepared before project commencement."
+          },
+          {
+            "title": "Regulatory Understanding",
+            "description": "Thorough understanding of Oman's regulatory and operational environment."
+          }
+        ],
+        "industries": [
+          {
+            "name": "Infrastructure Development",
+            "description": "Infrastructure readiness, coordination, and project assistance."
+          },
+          {
+            "name": "Industrial Facilities",
+            "description": "Industrial services for facilities throughout Oman."
+          },
+          {
+            "name": "Construction & Engineering",
+            "description": "Project assistance for infrastructure development initiatives."
+          },
+          {
+            "name": "Government Projects",
+            "description": "Compliant services for government entities and national programmes."
+          },
+          {
+            "name": "Facility Management",
+            "description": "Day-to-day management and operational oversight of facilities."
+          }
+        ],
+        "solutions": [
+          {
+            "title": "Facility Operations",
+            "description": "Day-to-day management and operational oversight of industrial and commercial facilities."
+          },
+          {
+            "title": "Maintenance Coordination",
+            "description": "Planned and corrective maintenance coordination to extend asset life and ensure reliability."
+          },
+          {
+            "title": "Project Assistance",
+            "description": "Project management and coordination assistance for infrastructure development initiatives."
+          }
+        ],
+        "process": [
+          {
+            "step": "01",
+            "title": "Facility Operations",
+            "description": "Day-to-day management and operational oversight of industrial and commercial facilities."
+          },
+          {
+            "step": "02",
+            "title": "Maintenance Coordination",
+            "description": "Planned and corrective maintenance coordination to extend asset life and ensure operational reliability."
+          },
+          {
+            "step": "03",
+            "title": "Operational Support",
+            "description": "Flexible operational support teams deployable across project sites, facilities, and field locations."
+          },
+          {
+            "step": "04",
+            "title": "Project Assistance",
+            "description": "On-demand project management and coordination assistance for infrastructure development initiatives."
+          }
+        ],
+        "faq": [],
+        "metrics": []
+      },
+      "technology-innovation": {
+        "title": "Technology Solutions",
+        "shortTitle": "Technology Solutions",
+        "eyebrow": "Service",
+        "tagline": "Innovative IT solutions driving digital transformation.",
+        "description": "Innovative IT solutions driving digital transformation.",
+        "overview": {
+          "headline": "Digital solutions for Oman's energy and industrial sectors",
+          "paragraphs": [
+            "In today's rapidly evolving industrial landscape, technology is not merely a support function — it is a critical enabler of operational excellence. Future Dimensions National LLC has invested significantly in building a technology and digital solutions capability that supports our clients' operational and business objectives through robust IT infrastructure, advanced networking, and intelligent digital systems.",
+            "We partner with leading technology vendors and solution providers to deliver end-to-end technology services that are tailored to the unique demands of Oman's energy and industrial sectors. Our technology division is structured to address both the day-to-day IT requirements of corporate clients and the more complex, mission-critical digital infrastructure needs of field operations and industrial facilities."
+          ]
+        },
+        "capabilities": [
+          {
+            "title": "IT Infrastructure",
+            "description": "Design, deployment, and management of enterprise-grade IT infrastructure for corporate and field environments."
+          },
+          {
+            "title": "Networking Solutions",
+            "description": "Comprehensive networking solutions including LAN, WAN, and secure wireless connectivity for industrial and corporate facilities."
+          },
+          {
+            "title": "Cybersecurity",
+            "description": "End-to-end cybersecurity services protecting critical operational technology and corporate information assets."
+          },
+          {
+            "title": "Digital Operations",
+            "description": "Digital transformation support enabling clients to optimise operations through data-driven decision making and smart automation."
+          }
+        ],
+        "benefits": [
+          {
+            "title": "Operational Enabler",
+            "description": "Technology as a critical enabler of operational excellence, not merely a support function."
+          },
+          {
+            "title": "Sector-Tailored Solutions",
+            "description": "End-to-end technology services tailored to Oman's energy and industrial sectors."
+          },
+          {
+            "title": "Mission-Critical Infrastructure",
+            "description": "Addressing complex digital infrastructure needs of field operations and industrial facilities."
+          },
+          {
+            "title": "Strategic Partnerships",
+            "description": "Partnerships with leading technology vendors and solution providers."
+          }
+        ],
+        "industries": [
+          {
+            "name": "Oil & Gas",
+            "description": "Operational and field support for Oman's dynamic energy sector."
+          },
+          {
+            "name": "Energy & Utilities",
+            "description": "Support aligned with the operational requirements of Oman's energy operators."
+          },
+          {
+            "name": "Industrial Facilities",
+            "description": "Industrial services for facilities throughout Oman."
+          },
+          {
+            "name": "Information Technology",
+            "description": "IT infrastructure and digital systems for corporate and field environments."
+          }
+        ],
+        "solutions": [
+          {
+            "title": "IT Infrastructure",
+            "description": "Enterprise-grade IT infrastructure for corporate and field environments."
+          },
+          {
+            "title": "Networking Solutions",
+            "description": "LAN, WAN, and secure wireless connectivity for industrial and corporate facilities."
+          },
+          {
+            "title": "Digital Operations",
+            "description": "Data-driven decision making and smart automation for operational optimisation."
+          }
+        ],
+        "process": [
+          {
+            "step": "01",
+            "title": "Discovery",
+            "description": "Deep-dive assessment of your requirements, objectives, and operational context."
+          },
+          {
+            "step": "02",
+            "title": "Strategy",
+            "description": "Tailored roadmap with milestones, resource allocation, and success criteria."
+          },
+          {
+            "step": "03",
+            "title": "Delivery",
+            "description": "Agile execution with dedicated teams, quality gates, and transparent reporting."
+          },
+          {
+            "step": "04",
+            "title": "Optimization",
+            "description": "Continuous improvement, performance monitoring, and long-term partnership support."
+          }
+        ],
+        "faq": [],
+        "metrics": []
+      },
+      "sustainability-innovation": {
+        "title": "Green Suburb & Sustainability Projects",
+        "shortTitle": "Green Suburb & Sustainability",
+        "eyebrow": "Service",
+        "tagline": "Responsible operations for enduring success",
+        "description": "Environmental responsibility, resource efficiency, and innovation culture embedded into every aspect of our operations.",
+        "overview": {
+          "headline": "Sustainable practice as the foundation of enduring success",
+          "paragraphs": [
+            "Future Dimensions National LLC recognises that sustainable business practice is not a constraint on growth — it is the very foundation upon which enduring commercial success is built. As Oman accelerates its transition towards a more diversified and sustainable economy, we are committed to embedding environmental responsibility, resource efficiency, and innovation culture into every aspect of our operations.",
+            "Our approach to sustainability is holistic and integrated. We work alongside our clients to identify opportunities for resource optimisation, waste reduction, and carbon-conscious operational practices, ensuring that our service delivery contributes positively to Oman's national sustainability agenda and international environmental commitments. We believe that the industries of tomorrow will be shaped by the companies that embrace innovation and responsible practice today."
+          ]
+        },
+        "capabilities": [
+          {
+            "title": "Sustainable Growth",
+            "description": "Scaling responsibly with environmental stewardship."
+          },
+          {
+            "title": "Efficient Resource Utilisation",
+            "description": "Minimising waste across all operations."
+          },
+          {
+            "title": "Responsible Operations",
+            "description": "Regulatory compliance and beyond."
+          },
+          {
+            "title": "Environmental Awareness",
+            "description": "Embedding eco-conscious thinking in our culture."
+          },
+          {
+            "title": "Innovation Culture",
+            "description": "Continuous improvement through creative problem-solving."
+          }
+        ],
+        "benefits": [
+          {
+            "title": "Holistic Approach",
+            "description": "Integrated sustainability embedded into every aspect of our operations."
+          },
+          {
+            "title": "Oman Vision 2040",
+            "description": "Strategy deliberately aligned with Oman Vision 2040 goals."
+          },
+          {
+            "title": "Commercial and Societal Value",
+            "description": "Delivering commercial value and broader societal benefit for a cleaner, more prosperous Oman."
+          },
+          {
+            "title": "Innovation Culture",
+            "description": "Continuous improvement through creative problem-solving and responsible practice."
+          }
+        ],
+        "industries": [
+          {
+            "name": "Oil & Gas",
+            "description": "Operational and field support for Oman's dynamic energy sector."
+          },
+          {
+            "name": "Energy & Utilities",
+            "description": "Support aligned with the operational requirements of Oman's energy operators."
+          },
+          {
+            "name": "Infrastructure Development",
+            "description": "Infrastructure readiness, coordination, and project assistance."
+          },
+          {
+            "name": "Industrial Facilities",
+            "description": "Industrial services for facilities throughout Oman."
+          },
+          {
+            "name": "Construction & Engineering",
+            "description": "Project assistance for infrastructure development initiatives."
+          },
+          {
+            "name": "Government Projects",
+            "description": "Compliant services for government entities and national programmes."
+          },
+          {
+            "name": "Facility Management",
+            "description": "Day-to-day management and operational oversight of facilities."
+          },
+          {
+            "name": "Logistics & Supply Chain",
+            "description": "Operational support deployable across project sites and field locations."
+          },
+          {
+            "name": "Information Technology",
+            "description": "IT infrastructure and digital systems for corporate and field environments."
+          },
+          {
+            "name": "Investment & Business Development",
+            "description": "Partnership and business development support across sectors."
+          }
+        ],
+        "solutions": [
+          {
+            "title": "Resource Optimisation",
+            "description": "Identifying opportunities for resource optimisation and waste reduction."
+          },
+          {
+            "title": "Carbon-Conscious Operations",
+            "description": "Operational practices that contribute to Oman's sustainability agenda."
+          },
+          {
+            "title": "Oman Vision 2040 Alignment",
+            "description": "Supporting economic diversification, environmental protection, and a knowledge-based economy."
+          }
+        ],
+        "process": [
+          {
+            "step": "01",
+            "title": "Discovery",
+            "description": "Deep-dive assessment of your requirements, objectives, and operational context."
+          },
+          {
+            "step": "02",
+            "title": "Strategy",
+            "description": "Tailored roadmap with milestones, resource allocation, and success criteria."
+          },
+          {
+            "step": "03",
+            "title": "Delivery",
+            "description": "Agile execution with dedicated teams, quality gates, and transparent reporting."
+          },
+          {
+            "step": "04",
+            "title": "Optimization",
+            "description": "Continuous improvement, performance monitoring, and long-term partnership support."
+          }
+        ],
+        "faq": [],
+        "metrics": []
+      },
+      "hse-quality": {
+        "title": "HSE & Quality",
+        "shortTitle": "HSE & Quality",
+        "eyebrow": "Service",
+        "tagline": "Safety and quality without compromise",
+        "description": "Health, Safety, and Environment excellence and rigorous quality assurance embedded in our corporate DNA.",
+        "overview": {
+          "headline": "HSE excellence and uncompromising quality",
+          "paragraphs": [
+            "Health, Safety, and Environment (HSE) excellence is not an aspiration at Future Dimensions National LLC — it is an absolute requirement embedded in our corporate DNA. We operate within a comprehensive HSE management framework that meets and, where possible, exceeds the standards set by Oman's regulatory authorities and the international energy industry's most demanding safety benchmarks.",
+            "Our commitment to quality is equally uncompromising. Every service we deliver is subject to rigorous quality assurance processes designed to ensure consistent, reliable, and measurable outcomes for our clients. We believe that a culture of safety and quality is built through continuous training, transparent reporting, and an unwavering commitment to accountability at every level of the organisation."
+          ]
+        },
+        "capabilities": [
+          {
+            "title": "Safety First Culture",
+            "description": "Zero-harm commitment embedded across all operations, with mandatory safety induction and ongoing behavioural safety programmes."
+          },
+          {
+            "title": "Environmental Responsibility",
+            "description": "Proactive environmental management ensuring all operations minimise ecological impact and comply with national environmental regulations."
+          },
+          {
+            "title": "Compliance Standards",
+            "description": "Full adherence to Oman's regulatory framework and alignment with international HSE and quality management standards."
+          },
+          {
+            "title": "Operational Reliability",
+            "description": "Robust quality control systems ensuring consistent, predictable, and reliable service delivery across all project types."
+          },
+          {
+            "title": "Continuous Improvement",
+            "description": "Systematic review and improvement processes leveraging incident learnings, client feedback, and industry benchmarking."
+          }
+        ],
+        "benefits": [
+          {
+            "title": "Absolute Requirement",
+            "description": "HSE excellence embedded in corporate DNA — not merely aspirational."
+          },
+          {
+            "title": "Regulatory Excellence",
+            "description": "Meeting and exceeding Oman's regulatory authorities and international energy industry safety benchmarks."
+          },
+          {
+            "title": "Measurable Outcomes",
+            "description": "Quality assurance processes ensuring consistent, reliable, and measurable client outcomes."
+          },
+          {
+            "title": "Continuous Improvement",
+            "description": "Systematic review leveraging incident learnings, client feedback, and industry benchmarking."
+          }
+        ],
+        "industries": [
+          {
+            "name": "Oil & Gas",
+            "description": "Operational and field support for Oman's dynamic energy sector."
+          },
+          {
+            "name": "Energy & Utilities",
+            "description": "Support aligned with the operational requirements of Oman's energy operators."
+          },
+          {
+            "name": "Infrastructure Development",
+            "description": "Infrastructure readiness, coordination, and project assistance."
+          },
+          {
+            "name": "Industrial Facilities",
+            "description": "Industrial services for facilities throughout Oman."
+          },
+          {
+            "name": "Construction & Engineering",
+            "description": "Project assistance for infrastructure development initiatives."
+          },
+          {
+            "name": "Government Projects",
+            "description": "Compliant services for government entities and national programmes."
+          },
+          {
+            "name": "Facility Management",
+            "description": "Day-to-day management and operational oversight of facilities."
+          },
+          {
+            "name": "Logistics & Supply Chain",
+            "description": "Operational support deployable across project sites and field locations."
+          },
+          {
+            "name": "Information Technology",
+            "description": "IT infrastructure and digital systems for corporate and field environments."
+          },
+          {
+            "name": "Investment & Business Development",
+            "description": "Partnership and business development support across sectors."
+          }
+        ],
+        "solutions": [
+          {
+            "title": "Safety First Culture",
+            "description": "Zero-harm commitment with mandatory safety induction and behavioural safety programmes."
+          },
+          {
+            "title": "Environmental Responsibility",
+            "description": "Proactive environmental management minimising ecological impact."
+          },
+          {
+            "title": "Quality Assurance",
+            "description": "Rigorous quality assurance processes for consistent, reliable outcomes."
+          }
+        ],
+        "process": [
+          {
+            "step": "01",
+            "title": "Discovery",
+            "description": "Deep-dive assessment of your requirements, objectives, and operational context."
+          },
+          {
+            "step": "02",
+            "title": "Strategy",
+            "description": "Tailored roadmap with milestones, resource allocation, and success criteria."
+          },
+          {
+            "step": "03",
+            "title": "Delivery",
+            "description": "Agile execution with dedicated teams, quality gates, and transparent reporting."
+          },
+          {
+            "step": "04",
+            "title": "Optimization",
+            "description": "Continuous improvement, performance monitoring, and long-term partnership support."
+          }
+        ],
+        "faq": [],
+        "metrics": []
+      },
+      "operational-readiness": {
+        "title": "Logistics & Supply Chain",
+        "shortTitle": "Logistics & Supply Chain",
+        "eyebrow": "Service",
+        "tagline": "Efficient logistics and supply chain solutions ensuring seamless operations and timely delivery.",
+        "description": "Efficient logistics and supply chain solutions ensuring seamless operations and timely delivery.",
+        "overview": {
+          "headline": "Readiness that is planned, structured, and maintained",
+          "paragraphs": [
+            "Future Dimensions National LLC has built its operational model around a fundamental principle: readiness is not reactive — it is planned, structured, and continuously maintained. Our operational readiness framework ensures that we are prepared to mobilise rapidly, engage responsibly, and deliver consistently across Oman's challenging and dynamic energy and industrial environment.",
+            "From the desert oilfields of Oman's interior to the coastal industrial zones of Muscat and beyond, our teams and systems are designed for the full spectrum of operational conditions. We invest in strategic partnerships, compliance systems, and capability development to ensure that our clients can rely on us — not just today, but as their long-term operational partner for years to come."
+          ]
+        },
+        "capabilities": [
+          {
+            "title": "Project Readiness",
+            "description": "Structured preparation ensuring teams and resources are fully ready before project commencement."
+          },
+          {
+            "title": "Compliance Systems",
+            "description": "Robust compliance systems aligned with Oman's regulatory framework and client requirements."
+          },
+          {
+            "title": "Capability Expansion",
+            "description": "Strategic capability development scaling with clients' evolving requirements."
+          },
+          {
+            "title": "Strategic Partnerships",
+            "description": "Investments in strategic partnerships supporting long-term operational reliability."
+          }
+        ],
+        "benefits": [
+          {
+            "title": "Rapid Mobilisation",
+            "description": "Prepared to mobilise rapidly across Oman's energy and industrial environment."
+          },
+          {
+            "title": "Long-Term Partnership",
+            "description": "Reliable operational partner for years to come, not just today."
+          },
+          {
+            "title": "Full Spectrum Operations",
+            "description": "Teams and systems designed for desert oilfields to coastal industrial zones."
+          },
+          {
+            "title": "Sustainable Growth",
+            "description": "Scaling capabilities while maintaining quality and reliability throughout the growth trajectory."
+          }
+        ],
+        "industries": [
+          {
+            "name": "Oil & Gas",
+            "description": "Operational and field support for Oman's dynamic energy sector."
+          },
+          {
+            "name": "Energy & Utilities",
+            "description": "Support aligned with the operational requirements of Oman's energy operators."
+          },
+          {
+            "name": "Infrastructure Development",
+            "description": "Infrastructure readiness, coordination, and project assistance."
+          },
+          {
+            "name": "Industrial Facilities",
+            "description": "Industrial services for facilities throughout Oman."
+          },
+          {
+            "name": "Construction & Engineering",
+            "description": "Project assistance for infrastructure development initiatives."
+          },
+          {
+            "name": "Government Projects",
+            "description": "Compliant services for government entities and national programmes."
+          },
+          {
+            "name": "Facility Management",
+            "description": "Day-to-day management and operational oversight of facilities."
+          },
+          {
+            "name": "Logistics & Supply Chain",
+            "description": "Operational support deployable across project sites and field locations."
+          },
+          {
+            "name": "Information Technology",
+            "description": "IT infrastructure and digital systems for corporate and field environments."
+          },
+          {
+            "name": "Investment & Business Development",
+            "description": "Partnership and business development support across sectors."
+          }
+        ],
+        "solutions": [
+          {
+            "title": "Project Readiness",
+            "description": "Structured preparation for rapid and responsible mobilisation."
+          },
+          {
+            "title": "Compliance Systems",
+            "description": "Robust systems aligned with regulatory and client requirements."
+          },
+          {
+            "title": "Capability Expansion",
+            "description": "Scaling capabilities in tandem with evolving client requirements."
+          }
+        ],
+        "process": [
+          {
+            "step": "01",
+            "title": "Project Readiness",
+            "description": "Structured preparation ensuring full readiness before project commencement."
+          },
+          {
+            "step": "02",
+            "title": "Compliance Systems",
+            "description": "Robust compliance systems aligned with regulatory and client requirements."
+          },
+          {
+            "step": "03",
+            "title": "Capability Expansion",
+            "description": "Strategic capability development scaling with client requirements."
+          },
+          {
+            "step": "04",
+            "title": "Strategic Partnerships",
+            "description": "Investments in partnerships supporting long-term operational reliability."
+          }
+        ],
+        "faq": [],
+        "metrics": []
+      },
+      "manpower-supply": {
+        "title": "Manpower Supply & Workforce Solutions",
+        "shortTitle": "Manpower Supply",
+        "eyebrow": "Service",
+        "tagline": "The right people. The right skills. Right on time.",
+        "description": "Reliable, skilled, and flexible manpower supply services tailored to your business needs.",
+        "overview": {
+          "headline": "The right people. The right skills. Right on time.",
+          "paragraphs": [
+            "FDN provides reliable, skilled, and flexible manpower supply services tailored to your business needs.",
+            "We support workforce requirements across industrial, construction, facilities, and project environments through a scope agreed with each client."
+          ]
+        },
+        "capabilities": [
+          {
+            "title": "Skilled & Trained Workforce",
+            "description": "Experienced and qualified personnel ready for industrial and project environments."
+          },
+          {
+            "title": "Quality & Safety Compliance",
+            "description": "Committed to industry quality and safety standards on every deployment."
+          },
+          {
+            "title": "Fast Deployment",
+            "description": "Quick workforce mobilisation when projects need people on site without delay."
+          },
+          {
+            "title": "Flexible Solutions",
+            "description": "Tailored manpower packages matched to your project requirements and timelines."
+          }
+        ],
+        "benefits": [
+          {
+            "title": "Trained & Experienced Teams",
+            "description": "Personnel selected for skill, reliability, and readiness in demanding environments."
+          },
+          {
+            "title": "Quality & Safety First",
+            "description": "Every mobilisation is guided by clear quality and safety expectations."
+          },
+          {
+            "title": "Speed to Site",
+            "description": "Fast response when projects need additional capacity immediately."
+          },
+          {
+            "title": "Flexible Engagement Models",
+            "description": "Solutions that adapt to short-term peaks or longer operational programmes."
+          }
+        ],
+        "industries": [
+          {
+            "name": "Oil & Gas",
+            "description": "Operational and field support for Oman's dynamic energy sector."
+          },
+          {
+            "name": "Construction & Engineering",
+            "description": "Project assistance for infrastructure development initiatives."
+          },
+          {
+            "name": "Industrial Facilities",
+            "description": "Industrial services for facilities throughout Oman."
+          },
+          {
+            "name": "Facility Management",
+            "description": "Day-to-day management and operational oversight of facilities."
+          },
+          {
+            "name": "Infrastructure Development",
+            "description": "Infrastructure readiness, coordination, and project assistance."
+          },
+          {
+            "name": "Logistics & Supply Chain",
+            "description": "Operational support deployable across project sites and field locations."
+          }
+        ],
+        "solutions": [
+          {
+            "title": "Technical Workforce",
+            "description": "Skilled technical labour for specialised project and site requirements."
+          },
+          {
+            "title": "Industrial & Construction Workforce",
+            "description": "Industrial and construction manpower supporting plant operations and build programmes."
+          },
+          {
+            "title": "Operation & Maintenance Workforce",
+            "description": "O&M crews that keep facilities productive and maintained."
+          }
+        ],
+        "process": [
+          {
+            "step": "01",
+            "title": "Define Requirements",
+            "description": "Clarify roles, skills, shift patterns, and site conditions."
+          },
+          {
+            "step": "02",
+            "title": "Select & Vet Talent",
+            "description": "Match qualified candidates against competency and safety criteria."
+          },
+          {
+            "step": "03",
+            "title": "Mobilise Quickly",
+            "description": "Deploy workforce with induction, documentation, and site readiness."
+          },
+          {
+            "step": "04",
+            "title": "Support & Adjust",
+            "description": "Monitor performance and flex headcount as project needs evolve."
+          }
+        ],
+        "faq": [
+          {
+            "question": "What types of manpower do you supply?",
+            "answer": "We supply technical, industrial, construction, and operations & maintenance workforce for projects across construction, industrial, oil & gas, and facility management sectors."
+          },
+          {
+            "question": "How quickly can teams be mobilised?",
+            "answer": "Mobilisation speed depends on role complexity and clearance requirements, but our model is built for fast deployment of trained, ready personnel."
+          },
+          {
+            "question": "Can you tailor packages to project needs?",
+            "answer": "Yes. We design flexible manpower solutions around your scope, duration, skills mix, and site requirements."
+          },
+          {
+            "question": "Do you emphasise safety and quality?",
+            "answer": "Absolutely. Quality and safety compliance are core to every manpower deployment we deliver."
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Workforce Categories"
+          },
+          {
+            "label": "Safety Focus"
+          },
+          {
+            "label": "Deployment Readiness"
+          },
+          {
+            "label": "Sectors Supported"
+          }
+        ]
+      }
+    },
+    "projects": {
+      "hero": {
+        "eyebrow": "Portfolio",
+        "title": "Landmark work across the globe",
+        "description": "From smart cities and renewable energy to cybersecurity and industrial complexes — explore FDN's most impactful projects.",
+        "imageAlt": "FDN global project portfolio"
+      },
+      "smart-city-abu-dhabi": {
+        "title": "Smart City Infrastructure",
+        "description": "A landmark smart city initiative integrating IoT sensors, AI-driven traffic management, and unified command center operations across Abu Dhabi's central district."
+      },
+      "renewable-energy-grid-riyadh": {
+        "title": "Renewable Energy Grid",
+        "description": "Utility-scale solar farm and grid integration project delivering 500MW of clean energy capacity to the Saudi national grid."
+      },
+      "national-cybersecurity-framework-doha": {
+        "title": "National Cybersecurity Framework",
+        "description": "Comprehensive national cybersecurity framework design and deployment protecting government networks, critical infrastructure, and citizen data across Qatar."
+      },
+      "industrial-complex-muscat": {
+        "title": "Industrial Complex Development",
+        "tagline": "Integrated industrial infrastructure for Oman's energy corridor",
+        "description": "Large-scale industrial complex including processing facilities, logistics hub, and supporting infrastructure in Muscat's industrial zone.",
+        "categoryLabel": "Infrastructure",
+        "challenge": "The client required a partner capable of delivering complex, multi-disciplinary outcomes on an accelerated timeline without compromising safety or quality.",
+        "solution": "FDN mobilised integrated teams across engineering, operations, and technology — applying proven methodologies, local expertise, and rigorous governance to deliver measurable results.",
+        "servicesDelivered": [
+          "Programme management",
+          "Technical delivery",
+          "Operational support"
+        ],
+        "technologies": [
+          "Enterprise systems",
+          "Operational analytics",
+          "Integrated project controls"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Mobilisation & planning",
+            "description": "Stakeholder alignment, site assessment, and detailed delivery planning."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Execution",
+            "description": "Core delivery against agreed milestones with continuous performance monitoring."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Handover & optimisation",
+            "description": "Operational transition, knowledge transfer, and performance optimisation."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "100%",
+            "label": "Safety compliance"
+          },
+          {
+            "value": "On time",
+            "label": "Delivery performance"
+          },
+          {
+            "value": "Multi-site",
+            "label": "Operational scope"
+          }
+        ]
+      },
+      "ai-platform-dubai": {
+        "title": "Enterprise AI Platform",
+        "description": "Enterprise-wide AI platform deployment enabling predictive analytics, intelligent automation, and decision intelligence for a major financial institution."
+      },
+      "metro-expansion-cairo": {
+        "title": "Metro Network Expansion",
+        "description": "Major metro line extension including 12 stations, tunneling works, and integrated transport management systems for Cairo's growing population."
+      },
+      "corporate-academy-ksa": {
+        "title": "National Corporate Academy",
+        "description": "Nationwide corporate learning academy delivering technical certification, leadership development, and digital skills programs across Saudi Arabia."
+      },
+      "green-hydrogen-fujairah": {
+        "title": "Green Hydrogen Production Facility",
+        "description": "First-of-its-kind green hydrogen production facility powered by solar energy, supporting the UAE's net-zero 2050 commitment."
+      },
+      "smart-facilities-difc": {
+        "title": "Smart Facilities Management — DIFC",
+        "description": "Integrated smart facilities management for 15 commercial towers in Dubai International Financial Centre with IoT-enabled operations."
+      },
+      "offshore-platform-maintenance": {
+        "title": "Offshore Platform Maintenance Program",
+        "description": "Multi-year offshore platform maintenance and integrity management program across 8 production assets in the Arabian Gulf."
+      },
+      "workforce-mobilization-africa": {
+        "title": "Pan-African Workforce Mobilization",
+        "description": "Large-scale workforce mobilization program supplying 3,000+ skilled professionals across infrastructure projects in West and East Africa."
+      },
+      "strategic-investment-portfolio": {
+        "title": "GCC Strategic Investment Portfolio",
+        "description": "Structured investment portfolio deploying $500M across technology, renewable energy, and infrastructure ventures in the GCC region."
+      },
+      "well-control-training-academy": {
+        "title": "Well Control Training Academy",
+        "tagline": "National-grade drilling and well control competency centre",
+        "description": "Design, fit-out, and operational support for a specialist well control training academy serving Oman's upstream sector.",
+        "categoryLabel": "Training",
+        "challenge": "The client required a partner capable of delivering complex, multi-disciplinary outcomes on an accelerated timeline without compromising safety or quality.",
+        "solution": "FDN mobilised integrated teams across engineering, operations, and technology — applying proven methodologies, local expertise, and rigorous governance to deliver measurable results.",
+        "servicesDelivered": [
+          "Programme management",
+          "Technical delivery",
+          "Operational support"
+        ],
+        "technologies": [
+          "Enterprise systems",
+          "Operational analytics",
+          "Integrated project controls"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Mobilisation & planning",
+            "description": "Stakeholder alignment, site assessment, and detailed delivery planning."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Execution",
+            "description": "Core delivery against agreed milestones with continuous performance monitoring."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Handover & optimisation",
+            "description": "Operational transition, knowledge transfer, and performance optimisation."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "100%",
+            "label": "Safety compliance"
+          },
+          {
+            "value": "On time",
+            "label": "Delivery performance"
+          },
+          {
+            "value": "Multi-site",
+            "label": "Operational scope"
+          }
+        ]
+      },
+      "oil-gas-field-support-oman": {
+        "title": "Oil & Gas Field Support Programme",
+        "tagline": "Operational readiness across upstream assets",
+        "description": "Integrated field support programme covering mobilisation, maintenance coordination, and operational readiness for energy-sector assets.",
+        "categoryLabel": "Oil & Gas",
+        "challenge": "The client required a partner capable of delivering complex, multi-disciplinary outcomes on an accelerated timeline without compromising safety or quality.",
+        "solution": "FDN mobilised integrated teams across engineering, operations, and technology — applying proven methodologies, local expertise, and rigorous governance to deliver measurable results.",
+        "servicesDelivered": [
+          "Programme management",
+          "Technical delivery",
+          "Operational support"
+        ],
+        "technologies": [
+          "Enterprise systems",
+          "Operational analytics",
+          "Integrated project controls"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Mobilisation & planning",
+            "description": "Stakeholder alignment, site assessment, and detailed delivery planning."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Execution",
+            "description": "Core delivery against agreed milestones with continuous performance monitoring."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Handover & optimisation",
+            "description": "Operational transition, knowledge transfer, and performance optimisation."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "100%",
+            "label": "Safety compliance"
+          },
+          {
+            "value": "On time",
+            "label": "Delivery performance"
+          },
+          {
+            "value": "Multi-site",
+            "label": "Operational scope"
+          }
+        ]
+      },
+      "energy-utilities-modernisation": {
+        "title": "Energy Utilities Modernisation",
+        "tagline": "Operational support for utility-sector infrastructure",
+        "description": "Modernisation and operational support initiative for utility infrastructure, improving reliability and performance across critical assets.",
+        "categoryLabel": "Infrastructure",
+        "challenge": "The client required a partner capable of delivering complex, multi-disciplinary outcomes on an accelerated timeline without compromising safety or quality.",
+        "solution": "FDN mobilised integrated teams across engineering, operations, and technology — applying proven methodologies, local expertise, and rigorous governance to deliver measurable results.",
+        "servicesDelivered": [
+          "Programme management",
+          "Technical delivery",
+          "Operational support"
+        ],
+        "technologies": [
+          "Enterprise systems",
+          "Operational analytics",
+          "Integrated project controls"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Mobilisation & planning",
+            "description": "Stakeholder alignment, site assessment, and detailed delivery planning."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Execution",
+            "description": "Core delivery against agreed milestones with continuous performance monitoring."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Handover & optimisation",
+            "description": "Operational transition, knowledge transfer, and performance optimisation."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "100%",
+            "label": "Safety compliance"
+          },
+          {
+            "value": "On time",
+            "label": "Delivery performance"
+          },
+          {
+            "value": "Multi-site",
+            "label": "Operational scope"
+          }
+        ]
+      },
+      "facility-management-portfolio": {
+        "title": "Industrial Facility Management Portfolio",
+        "tagline": "Integrated facility operations across commercial and industrial sites",
+        "description": "Multi-site facility management programme delivering maintenance, compliance, and operational oversight for industrial and commercial facilities.",
+        "categoryLabel": "Building Management",
+        "challenge": "The client required a partner capable of delivering complex, multi-disciplinary outcomes on an accelerated timeline without compromising safety or quality.",
+        "solution": "FDN mobilised integrated teams across engineering, operations, and technology — applying proven methodologies, local expertise, and rigorous governance to deliver measurable results.",
+        "servicesDelivered": [
+          "Programme management",
+          "Technical delivery",
+          "Operational support"
+        ],
+        "technologies": [
+          "Enterprise systems",
+          "Operational analytics",
+          "Integrated project controls"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Mobilisation & planning",
+            "description": "Stakeholder alignment, site assessment, and detailed delivery planning."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Execution",
+            "description": "Core delivery against agreed milestones with continuous performance monitoring."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Handover & optimisation",
+            "description": "Operational transition, knowledge transfer, and performance optimisation."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "100%",
+            "label": "Safety compliance"
+          },
+          {
+            "value": "On time",
+            "label": "Delivery performance"
+          },
+          {
+            "value": "Multi-site",
+            "label": "Operational scope"
+          }
+        ]
+      },
+      "technology-innovation-platform": {
+        "title": "Technology & Innovation Platform",
+        "tagline": "Digital infrastructure for field and corporate operations",
+        "description": "Enterprise technology platform supporting operational visibility, asset management, and secure digital workflows across distributed teams.",
+        "categoryLabel": "Technology",
+        "challenge": "The client required a partner capable of delivering complex, multi-disciplinary outcomes on an accelerated timeline without compromising safety or quality.",
+        "solution": "FDN mobilised integrated teams across engineering, operations, and technology — applying proven methodologies, local expertise, and rigorous governance to deliver measurable results.",
+        "servicesDelivered": [
+          "Programme management",
+          "Technical delivery",
+          "Operational support"
+        ],
+        "technologies": [
+          "Enterprise systems",
+          "Operational analytics",
+          "Integrated project controls"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Mobilisation & planning",
+            "description": "Stakeholder alignment, site assessment, and detailed delivery planning."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Execution",
+            "description": "Core delivery against agreed milestones with continuous performance monitoring."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Handover & optimisation",
+            "description": "Operational transition, knowledge transfer, and performance optimisation."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "100%",
+            "label": "Safety compliance"
+          },
+          {
+            "value": "On time",
+            "label": "Delivery performance"
+          },
+          {
+            "value": "Multi-site",
+            "label": "Operational scope"
+          }
+        ]
+      },
+      "government-infrastructure-readiness": {
+        "title": "Government Infrastructure Readiness",
+        "tagline": "Programme support for public-sector infrastructure initiatives",
+        "description": "Infrastructure readiness and coordination support for government-led development programmes requiring multi-vendor integration.",
+        "categoryLabel": "Infrastructure",
+        "challenge": "The client required a partner capable of delivering complex, multi-disciplinary outcomes on an accelerated timeline without compromising safety or quality.",
+        "solution": "FDN mobilised integrated teams across engineering, operations, and technology — applying proven methodologies, local expertise, and rigorous governance to deliver measurable results.",
+        "servicesDelivered": [
+          "Programme management",
+          "Technical delivery",
+          "Operational support"
+        ],
+        "technologies": [
+          "Enterprise systems",
+          "Operational analytics",
+          "Integrated project controls"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Mobilisation & planning",
+            "description": "Stakeholder alignment, site assessment, and detailed delivery planning."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Execution",
+            "description": "Core delivery against agreed milestones with continuous performance monitoring."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Handover & optimisation",
+            "description": "Operational transition, knowledge transfer, and performance optimisation."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "100%",
+            "label": "Safety compliance"
+          },
+          {
+            "value": "On time",
+            "label": "Delivery performance"
+          },
+          {
+            "value": "Multi-site",
+            "label": "Operational scope"
+          }
+        ]
+      },
+      "logistics-supply-chain-operations": {
+        "title": "Logistics & Supply Chain Operations",
+        "tagline": "Field logistics support for industrial programmes",
+        "description": "Supply chain and logistics coordination supporting project sites and field operations with safety-led delivery models.",
+        "categoryLabel": "Manpower",
+        "challenge": "The client required a partner capable of delivering complex, multi-disciplinary outcomes on an accelerated timeline without compromising safety or quality.",
+        "solution": "FDN mobilised integrated teams across engineering, operations, and technology — applying proven methodologies, local expertise, and rigorous governance to deliver measurable results.",
+        "servicesDelivered": [
+          "Programme management",
+          "Technical delivery",
+          "Operational support"
+        ],
+        "technologies": [
+          "Enterprise systems",
+          "Operational analytics",
+          "Integrated project controls"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Mobilisation & planning",
+            "description": "Stakeholder alignment, site assessment, and detailed delivery planning."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Execution",
+            "description": "Core delivery against agreed milestones with continuous performance monitoring."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Handover & optimisation",
+            "description": "Operational transition, knowledge transfer, and performance optimisation."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "100%",
+            "label": "Safety compliance"
+          },
+          {
+            "value": "On time",
+            "label": "Delivery performance"
+          },
+          {
+            "value": "Multi-site",
+            "label": "Operational scope"
+          }
+        ]
+      },
+      "sustainability-innovation-programme": {
+        "title": "Sustainability & Innovation Programme",
+        "tagline": "Environmental efficiency across industrial operations",
+        "description": "Sustainability-led operational improvement programme focused on resource efficiency, environmental compliance, and innovation culture.",
+        "categoryLabel": "Sustainability",
+        "challenge": "The client required a partner capable of delivering complex, multi-disciplinary outcomes on an accelerated timeline without compromising safety or quality.",
+        "solution": "FDN mobilised integrated teams across engineering, operations, and technology — applying proven methodologies, local expertise, and rigorous governance to deliver measurable results.",
+        "servicesDelivered": [
+          "Programme management",
+          "Technical delivery",
+          "Operational support"
+        ],
+        "technologies": [
+          "Enterprise systems",
+          "Operational analytics",
+          "Integrated project controls"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Mobilisation & planning",
+            "description": "Stakeholder alignment, site assessment, and detailed delivery planning."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Execution",
+            "description": "Core delivery against agreed milestones with continuous performance monitoring."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Handover & optimisation",
+            "description": "Operational transition, knowledge transfer, and performance optimisation."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "100%",
+            "label": "Safety compliance"
+          },
+          {
+            "value": "On time",
+            "label": "Delivery performance"
+          },
+          {
+            "value": "Multi-site",
+            "label": "Operational scope"
+          }
+        ]
+      },
+      "investment-business-development": {
+        "title": "Strategic Investment & Business Development",
+        "tagline": "Partnership-led growth across high-value sectors",
+        "description": "Structured business development and investment support programme enabling cross-sector partnerships and commercial expansion.",
+        "categoryLabel": "Investment",
+        "challenge": "The client required a partner capable of delivering complex, multi-disciplinary outcomes on an accelerated timeline without compromising safety or quality.",
+        "solution": "FDN mobilised integrated teams across engineering, operations, and technology — applying proven methodologies, local expertise, and rigorous governance to deliver measurable results.",
+        "servicesDelivered": [
+          "Programme management",
+          "Technical delivery",
+          "Operational support"
+        ],
+        "technologies": [
+          "Enterprise systems",
+          "Operational analytics",
+          "Integrated project controls"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Mobilisation & planning",
+            "description": "Stakeholder alignment, site assessment, and detailed delivery planning."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Execution",
+            "description": "Core delivery against agreed milestones with continuous performance monitoring."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Handover & optimisation",
+            "description": "Operational transition, knowledge transfer, and performance optimisation."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "100%",
+            "label": "Safety compliance"
+          },
+          {
+            "value": "On time",
+            "label": "Delivery performance"
+          },
+          {
+            "value": "Multi-site",
+            "label": "Operational scope"
+          }
+        ]
+      },
+      "green-suburbs": {
+        "title": "Al Dawahi Al Khadra — Green Suburbs",
+        "tagline": "Where tranquility meets nature and your lifestyle flourishes",
+        "description": "A modern residential development featuring sustainable green environments, spacious contemporary design, and a safe, family-oriented community lifestyle.",
+        "categoryLabel": "Investment",
+        "challenge": "Create a residential community that balances modern architecture with wide green spaces, recreational amenities, and an exceptional quality of life for families.",
+        "solution": "Al Dawahi Al Khadra delivers a sustainable green environment with contemporary design, spacious living areas, integrated recreational facilities, and a safe community setting ideal for families.",
+        "servicesDelivered": [
+          "Sustainable community planning",
+          "Modern residential design",
+          "Lifestyle amenities development"
+        ],
+        "technologies": [
+          "Sustainable landscaping",
+          "Modern residential architecture",
+          "Community amenities"
+        ],
+        "timeline": [
+          {
+            "phase": "Phase 1",
+            "title": "Master planning",
+            "description": "Community concept, green-space strategy, and lifestyle programming."
+          },
+          {
+            "phase": "Phase 2",
+            "title": "Development",
+            "description": "Delivery of contemporary residences with terraces, amenities, and landscaping."
+          },
+          {
+            "phase": "Phase 3",
+            "title": "Community activation",
+            "description": "Handover of recreational facilities and activation of family-oriented living."
+          }
+        ],
+        "achievements": [
+          {
+            "value": "Green",
+            "label": "Sustainable environment"
+          },
+          {
+            "value": "Family",
+            "label": "Community focus"
+          },
+          {
+            "value": "Modern",
+            "label": "Contemporary design"
+          }
+        ]
+      }
+    },
+    "contact": {
+      "hero": {
+        "eyebrow": "Contact",
+        "title": "Let's build something extraordinary together",
+        "description": "Connect with FDN's global team. Whether you're exploring a partnership, requesting a proposal, or seeking support — we're here to help."
+      }
+    },
+    "careers": {
+      "hero": {
+        "eyebrow": "Careers",
+        "title": "Build the future with FDN",
+        "description": "Join an Omani team of innovators shaping technology, energy, and infrastructure across the Sultanate of Oman."
+      }
+    },
+    "articles": {
+      "fdn-expands-ai-platform-mena": {
+        "title": "FDN Expands Enterprise AI Platform Across the Middle East",
+        "excerpt": "Future Dimensions National launches its next-generation AI platform, enabling intelligent automation for government and enterprise clients across 12 new markets.",
+        "categoryLabel": "Technology",
+        "tableOfContents": [
+          {
+            "title": "Overview"
+          },
+          {
+            "title": "Platform Capabilities"
+          },
+          {
+            "title": "Regional Impact"
+          },
+          {
+            "title": "Future Outlook"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "Overview",
+            "id": "overview"
+          },
+          {
+            "type": "paragraph",
+            "content": "Future Dimensions National (FDN) today announced the regional expansion of its enterprise AI platform, bringing advanced machine learning, natural language processing, and predictive analytics capabilities to government and enterprise clients across 12 new Middle East and North Africa markets."
+          },
+          {
+            "type": "quote",
+            "content": "This platform represents a fundamental shift in how organizations in our region harness artificial intelligence — not as a pilot project, but as core infrastructure.",
+            "attribution": "Dr. Ahmed Al-Rashid, Chief Technology Officer"
+          },
+          {
+            "type": "heading",
+            "content": "Platform Capabilities",
+            "id": "capabilities"
+          },
+          {
+            "type": "paragraph",
+            "content": "The expanded platform includes pre-built industry modules for finance, energy, healthcare, and public sector applications. Organizations can deploy AI agents for document processing, customer service automation, and operational forecasting within weeks rather than months."
+          },
+          {
+            "type": "paragraph",
+            "content": "Built on a sovereign cloud architecture, the platform ensures data residency compliance across GCC jurisdictions while maintaining interoperability with global cloud providers."
+          },
+          {
+            "type": "heading",
+            "content": "Regional Impact",
+            "id": "impact"
+          },
+          {
+            "type": "paragraph",
+            "content": "Early adopters in the UAE and Saudi Arabia have reported up to 40% reduction in manual processing time and 25% improvement in decision-making speed. FDN plans to onboard 200 enterprise clients on the platform by end of 2027."
+          },
+          {
+            "type": "heading",
+            "content": "Future Outlook",
+            "id": "outlook"
+          },
+          {
+            "type": "paragraph",
+            "content": "FDN will host a series of AI readiness workshops across Dubai, Riyadh, and Doha in Q3 2026, offering hands-on demonstrations and architecture consultations for CIOs and digital transformation leaders."
+          }
+        ]
+      },
+      "smart-city-partnership-abu-dhabi": {
+        "title": "FDN Partners with Abu Dhabi on Next-Generation Smart City Initiative",
+        "excerpt": "A landmark partnership will deploy integrated IoT, AI, and sustainability systems across a 50-square-kilometer urban development zone.",
+        "categoryLabel": "Projects",
+        "tableOfContents": [
+          {
+            "title": "Partnership Details"
+          },
+          {
+            "title": "Technology Stack"
+          },
+          {
+            "title": "Implementation Timeline"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "Partnership Details",
+            "id": "partnership"
+          },
+          {
+            "type": "paragraph",
+            "content": "FDN has signed a strategic partnership with Abu Dhabi authorities to design and implement integrated smart city infrastructure across a major urban development zone, covering mobility, energy, water, and public safety systems."
+          },
+          {
+            "type": "heading",
+            "content": "Technology Stack",
+            "id": "technology"
+          },
+          {
+            "type": "paragraph",
+            "content": "The initiative combines FDN's digital twin platform with edge computing nodes, 5G connectivity, and AI-powered traffic and energy management systems. Over 10,000 IoT sensors will monitor environmental conditions, infrastructure health, and citizen services in real time."
+          },
+          {
+            "type": "heading",
+            "content": "Implementation Timeline",
+            "id": "timeline"
+          },
+          {
+            "type": "paragraph",
+            "content": "Phase one deployment begins in Q4 2026, with full operational capability targeted for 2029. The project is expected to create 2,000 direct and indirect jobs in the UAE."
+          }
+        ]
+      },
+      "chairman-vision-2030": {
+        "title": "Chairman's Message: Engineering Possibilities Through 2030",
+        "excerpt": "Chairman Khalid Al-Nuaimi outlines FDN's strategic vision for the next decade — innovation, sustainability, and global expansion.",
+        "categoryLabel": "Leadership",
+        "tableOfContents": [
+          {
+            "title": "Chairman's Message"
+          },
+          {
+            "title": "Strategic Priorities"
+          },
+          {
+            "title": "Our Commitment"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "Chairman's Message",
+            "id": "message"
+          },
+          {
+            "type": "paragraph",
+            "content": "As we approach our 25th anniversary, FDN stands at an inflection point. The convergence of artificial intelligence, renewable energy, and digital infrastructure creates unprecedented opportunities for organizations willing to lead rather than follow."
+          },
+          {
+            "type": "quote",
+            "content": "Our mission remains unchanged: to engineer tomorrow's possibilities. What has evolved is the scale and speed at which we can deliver impact.",
+            "attribution": "Khalid Al-Nuaimi, Chairman"
+          },
+          {
+            "type": "heading",
+            "content": "Strategic Priorities",
+            "id": "priorities"
+          },
+          {
+            "type": "paragraph",
+            "content": "Through 2030, FDN will invest $2 billion in AI and digital infrastructure, expand renewable energy capacity by 300%, and grow our workforce to 20,000 professionals across emerging markets in Africa and Southeast Asia."
+          },
+          {
+            "type": "heading",
+            "content": "Our Commitment",
+            "id": "commitment"
+          },
+          {
+            "type": "paragraph",
+            "content": "We commit to maintaining the highest standards of governance, transparency, and environmental stewardship while delivering exceptional value to our clients, partners, and communities."
+          }
+        ]
+      },
+      "sustainability-report-2026": {
+        "title": "FDN Publishes 2026 Sustainability Report: Net Zero Progress",
+        "excerpt": "The annual report details FDN's progress toward net-zero operations, renewable energy investments, and community impact programs across 45 countries.",
+        "categoryLabel": "Sustainability",
+        "tableOfContents": [
+          {
+            "title": "Key Highlights"
+          },
+          {
+            "title": "Emissions Reduction"
+          },
+          {
+            "title": "Community Programs"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "Key Highlights",
+            "id": "highlights"
+          },
+          {
+            "type": "paragraph",
+            "content": "FDN's 2026 Sustainability Report reveals a 32% reduction in Scope 1 and 2 emissions since 2020, surpassing the company's interim 2030 target ahead of schedule. Renewable energy now accounts for 48% of the company's global power consumption."
+          },
+          {
+            "type": "heading",
+            "content": "Emissions Reduction",
+            "id": "emissions"
+          },
+          {
+            "type": "paragraph",
+            "content": "Major contributors to emissions reduction include solar installations at 15 FDN facilities, fleet electrification programs, and green building certifications across new office and project sites."
+          },
+          {
+            "type": "heading",
+            "content": "Community Programs",
+            "id": "community"
+          },
+          {
+            "type": "paragraph",
+            "content": "The FDN Foundation invested $12 million in STEM education, water access, and reforestation programs across Africa and South Asia, benefiting over 50,000 people in underserved communities."
+          }
+        ]
+      },
+      "cybersecurity-framework-launch": {
+        "title": "FDN Launches National-Grade Cybersecurity Framework for Critical Infrastructure",
+        "excerpt": "A comprehensive security framework designed for energy, utilities, and government sectors is now available across the GCC.",
+        "categoryLabel": "Technology",
+        "tableOfContents": [
+          {
+            "title": "Framework Overview"
+          },
+          {
+            "title": "Compliance Standards"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "Framework Overview",
+            "id": "framework"
+          },
+          {
+            "type": "paragraph",
+            "content": "FDN's new CyberShield framework provides end-to-end security architecture for critical infrastructure operators, integrating zero-trust networking, continuous threat monitoring, and incident response playbooks aligned with NIST and ISO 27001 standards."
+          },
+          {
+            "type": "heading",
+            "content": "Compliance Standards",
+            "id": "standards"
+          },
+          {
+            "type": "paragraph",
+            "content": "The framework has been validated against UAE IA standards, Saudi NCA requirements, and Qatar's National Cyber Security Strategy, enabling cross-border compliance for multinational operators."
+          }
+        ]
+      },
+      "renewable-energy-milestone": {
+        "title": "FDN Reaches 2 GW Renewable Energy Capacity Across MENA",
+        "excerpt": "Solar and wind projects in the UAE, Saudi Arabia, and Egypt push FDN past a major clean energy milestone.",
+        "categoryLabel": "Projects",
+        "tableOfContents": [
+          {
+            "title": "The Milestone"
+          },
+          {
+            "title": "Key Projects"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "The Milestone",
+            "id": "milestone"
+          },
+          {
+            "type": "paragraph",
+            "content": "FDN has surpassed 2 gigawatts of operational renewable energy capacity across the Middle East and North Africa, powering the equivalent of 1.2 million homes and avoiding 3.5 million tonnes of CO2 annually."
+          },
+          {
+            "type": "heading",
+            "content": "Key Projects",
+            "id": "projects"
+          },
+          {
+            "type": "paragraph",
+            "content": "Contributing projects include the Riyadh Solar Grid (800 MW), Egypt Red Sea Wind Farm (450 MW), and multiple distributed solar installations across UAE commercial and industrial sites."
+          }
+        ]
+      },
+      "digital-twin-construction": {
+        "title": "How Digital Twins Are Transforming Mega-Project Delivery",
+        "excerpt": "An in-depth look at FDN's digital twin methodology and its impact on construction timelines, cost control, and safety.",
+        "categoryLabel": "Innovation",
+        "tableOfContents": [
+          {
+            "title": "Introduction"
+          },
+          {
+            "title": "FDN Methodology"
+          },
+          {
+            "title": "Measured Results"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "Introduction",
+            "id": "introduction"
+          },
+          {
+            "type": "paragraph",
+            "content": "Digital twin technology is no longer experimental in construction — it is becoming the standard for mega-project delivery. FDN has deployed digital twins across 15 active construction programs totaling $8 billion in project value."
+          },
+          {
+            "type": "heading",
+            "content": "FDN Methodology",
+            "id": "methodology"
+          },
+          {
+            "type": "paragraph",
+            "content": "Our approach integrates BIM models, IoT sensor data, and AI-powered progress tracking into a unified virtual representation that updates in near real-time. Project managers, engineers, and stakeholders access a single source of truth for design, schedule, and cost."
+          },
+          {
+            "type": "heading",
+            "content": "Measured Results",
+            "id": "results"
+          },
+          {
+            "type": "paragraph",
+            "content": "Projects using FDN digital twins report 18% faster completion times, 12% cost savings, and 40% reduction in rework incidents compared to traditional delivery methods."
+          }
+        ]
+      },
+      "women-in-leadership-initiative": {
+        "title": "FDN Launches Global Women in Leadership Initiative",
+        "excerpt": "A $5 million program to accelerate women's advancement into senior leadership roles across all FDN divisions and geographies.",
+        "categoryLabel": "Corporate",
+        "tableOfContents": [
+          {
+            "title": "Program Overview"
+          },
+          {
+            "title": "Goals and Targets"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "Program Overview",
+            "id": "program"
+          },
+          {
+            "type": "paragraph",
+            "content": "The Women in Leadership Initiative provides mentorship, executive coaching, and accelerated career pathways for high-potential women across FDN's 45-country operations. The program targets 40% women in senior leadership by 2030."
+          },
+          {
+            "type": "heading",
+            "content": "Goals and Targets",
+            "id": "goals"
+          },
+          {
+            "type": "paragraph",
+            "content": "In its first year, the initiative will enroll 200 participants, partner with 10 leading business schools, and establish regional leadership councils in the UAE, UK, and Singapore."
+          }
+        ]
+      },
+      "qatar-office-opening": {
+        "title": "FDN Opens Regional Headquarters in Doha, Qatar",
+        "excerpt": "The new 15,000 sqm facility strengthens FDN's presence in Qatar and serves as a hub for energy and infrastructure projects.",
+        "categoryLabel": "Corporate",
+        "tableOfContents": [
+          {
+            "title": "Grand Opening"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "Grand Opening",
+            "id": "opening"
+          },
+          {
+            "type": "paragraph",
+            "content": "FDN officially inaugurated its Qatar regional headquarters in West Bay, Doha, marking a significant expansion of the company's Gulf operations. The facility houses 400 professionals focused on energy, infrastructure, and digital transformation projects."
+          }
+        ]
+      },
+      "blockchain-supply-chain": {
+        "title": "Blockchain-Powered Supply Chain Transparency for Oil & Gas",
+        "excerpt": "FDN deploys blockchain traceability across a major oil & gas supply chain, enabling end-to-end provenance and compliance.",
+        "categoryLabel": "Innovation",
+        "tableOfContents": [
+          {
+            "title": "The Solution"
+          },
+          {
+            "title": "Business Benefits"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "The Solution",
+            "id": "solution"
+          },
+          {
+            "type": "paragraph",
+            "content": "FDN's ChainTrace platform uses permissioned blockchain to record every transaction, inspection, and handoff in complex oil and gas supply chains, from extraction to delivery."
+          },
+          {
+            "type": "heading",
+            "content": "Business Benefits",
+            "id": "benefits"
+          },
+          {
+            "type": "paragraph",
+            "content": "Early deployment with a major GCC operator reduced audit preparation time by 60% and improved supplier compliance visibility across 200+ vendors."
+          }
+        ]
+      },
+      "edge-computing-infrastructure": {
+        "title": "Edge Computing Infrastructure: The Foundation of Real-Time Intelligence",
+        "excerpt": "Why distributed edge nodes are essential for smart cities, industrial IoT, and autonomous systems — and how FDN is building the backbone.",
+        "categoryLabel": "Technology",
+        "tableOfContents": [
+          {
+            "title": "Why Edge Matters"
+          },
+          {
+            "title": "FDN's Approach"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "Why Edge Matters",
+            "id": "why-edge"
+          },
+          {
+            "type": "paragraph",
+            "content": "Centralized cloud computing cannot meet the latency, bandwidth, and sovereignty requirements of modern industrial and urban systems. Edge computing brings processing power closer to data sources, enabling real-time decisions."
+          },
+          {
+            "type": "heading",
+            "content": "FDN's Approach",
+            "id": "fdn-approach"
+          },
+          {
+            "type": "paragraph",
+            "content": "FDN operates 150 edge nodes across the GCC, each equipped with GPU acceleration, secure enclaves, and automated failover. These nodes power smart traffic systems, predictive maintenance, and AI inference at the point of action."
+          }
+        ]
+      },
+      "annual-innovation-summit-recap": {
+        "title": "FDN Innovation Summit 2026: Highlights and Key Takeaways",
+        "excerpt": "Over 2,000 leaders gathered in Dubai for FDN's annual innovation summit — here are the top moments and announcements.",
+        "categoryLabel": "Innovation",
+        "tableOfContents": [
+          {
+            "title": "Summit Highlights"
+          },
+          {
+            "title": "Key Announcements"
+          }
+        ],
+        "sections": [
+          {
+            "type": "heading",
+            "content": "Summit Highlights",
+            "id": "highlights"
+          },
+          {
+            "type": "paragraph",
+            "content": "The FDN Innovation Summit 2026 brought together CTOs, policymakers, and industry pioneers for three days of keynotes, workshops, and live demonstrations at Dubai World Trade Centre."
+          },
+          {
+            "type": "heading",
+            "content": "Key Announcements",
+            "id": "announcements"
+          },
+          {
+            "type": "paragraph",
+            "content": "Major announcements included the AI platform expansion, a new partnership with three leading universities for AI research, and the launch of FDN Ventures — a $100M corporate venture fund."
+          }
+        ]
+      }
+    },
+    "jobs": {
+      "senior-cloud-architect": {
+        "title": "Senior Cloud Architect",
+        "summary": "Lead cloud architecture and migration programs for enterprise clients across the Middle East.",
+        "description": "We are seeking an experienced Cloud Architect to design and deliver multi-cloud solutions for FDN's enterprise clients. You will lead architecture decisions, mentor engineering teams, and drive cloud transformation initiatives.",
+        "departmentLabel": "Technology",
+        "employmentTypeLabel": "Full-time",
+        "experienceLevelLabel": "Senior Level",
+        "responsibilities": [
+          "Design and implement multi-cloud architectures across AWS, Azure, and GCP",
+          "Lead cloud migration programs for enterprise and government clients",
+          "Define cloud governance, security, and cost optimization frameworks",
+          "Mentor cloud engineering teams and conduct architecture reviews",
+          "Collaborate with cybersecurity on cloud security architecture"
+        ],
+        "requirements": [
+          "8+ years in cloud architecture and infrastructure engineering",
+          "Expert-level AWS or Azure certification (Solutions Architect Professional or equivalent)",
+          "Experience with Kubernetes, Terraform, and Infrastructure as Code",
+          "Strong stakeholder management and client-facing skills"
+        ],
+        "qualifications": [
+          "Bachelor's degree in Computer Science or related field",
+          "AWS/Azure/GCP professional certifications",
+          "Experience in GCC enterprise or government cloud projects"
+        ],
+        "benefits": [
+          "Competitive salary + bonus",
+          "Health insurance",
+          "Annual training budget",
+          "Visa sponsorship"
+        ]
+      },
+      "ai-ml-engineer": {
+        "title": "AI / ML Engineer",
+        "summary": "Build and deploy production machine learning models for enterprise AI platforms.",
+        "description": "Join FDN's AI division to develop, deploy, and maintain ML models that power intelligent automation across industries including finance, energy, and government.",
+        "departmentLabel": "AI & Digital",
+        "employmentTypeLabel": "Full-time",
+        "experienceLevelLabel": "Mid Level",
+        "responsibilities": [
+          "Develop and deploy ML models for prediction, classification, and NLP tasks",
+          "Build MLOps pipelines for model training, validation, and monitoring",
+          "Collaborate with data engineers on feature engineering and data pipelines",
+          "Implement model explainability and governance frameworks"
+        ],
+        "requirements": [
+          "4+ years in machine learning engineering or data science",
+          "Proficiency in Python, TensorFlow/PyTorch, and scikit-learn",
+          "Experience with MLOps tools (MLflow, Kubeflow, or similar)",
+          "Strong understanding of model evaluation and production deployment"
+        ],
+        "qualifications": [
+          "Master's degree in Computer Science, AI, or related field preferred",
+          "Published research or Kaggle competition experience is a plus"
+        ],
+        "benefits": [
+          "Competitive salary",
+          "GPU compute access",
+          "Conference attendance",
+          "Flexible hybrid work"
+        ]
+      },
+      "cybersecurity-analyst": {
+        "title": "Cybersecurity Analyst",
+        "summary": "Monitor, detect, and respond to security threats in our 24/7 Security Operations Center.",
+        "description": "FDN's SOC team protects critical infrastructure for governments and enterprises. As a Cybersecurity Analyst, you will monitor security events, investigate incidents, and contribute to threat intelligence.",
+        "departmentLabel": "Cybersecurity",
+        "employmentTypeLabel": "Full-time",
+        "experienceLevelLabel": "Mid Level",
+        "responsibilities": [
+          "Monitor SIEM alerts and investigate security incidents",
+          "Conduct vulnerability assessments and penetration testing support",
+          "Develop and maintain security playbooks and runbooks",
+          "Participate in threat hunting and intelligence analysis"
+        ],
+        "requirements": [
+          "3+ years in SOC operations or security analysis",
+          "CISSP, CEH, or OSCP certification preferred",
+          "Experience with SIEM platforms (Splunk, QRadar, or Sentinel)",
+          "Knowledge of NIST CSF and ISO 27001 frameworks"
+        ],
+        "qualifications": [
+          "Bachelor's degree in Cybersecurity, IT, or related field",
+          "Experience with OT/ICS security is a plus"
+        ],
+        "benefits": [
+          "Shift allowances",
+          "Certification sponsorship",
+          "Health coverage",
+          "Career progression"
+        ]
+      },
+      "civil-project-manager": {
+        "title": "Civil Project Manager",
+        "summary": "Manage large-scale infrastructure projects from planning through commissioning.",
+        "description": "Lead civil engineering and infrastructure projects for FDN's construction division. You will oversee project delivery, manage subcontractors, and ensure safety and quality standards.",
+        "departmentLabel": "Construction",
+        "employmentTypeLabel": "Full-time",
+        "experienceLevelLabel": "Senior Level",
+        "responsibilities": [
+          "Manage end-to-end delivery of infrastructure projects ($50M+ value)",
+          "Develop project schedules, budgets, and risk management plans",
+          "Lead multidisciplinary teams of engineers, contractors, and consultants",
+          "Ensure compliance with safety, quality, and environmental standards"
+        ],
+        "requirements": [
+          "10+ years in civil/infrastructure project management",
+          "PMP or PRINCE2 certification required",
+          "Experience with Primavera P6 and BIM workflows",
+          "Proven track record delivering projects on time and budget"
+        ],
+        "qualifications": [
+          "Bachelor's degree in Civil Engineering",
+          "NEBOSH or equivalent safety certification"
+        ],
+        "benefits": [
+          "Project bonus",
+          "Company vehicle",
+          "Housing allowance",
+          "Annual leave + travel"
+        ]
+      },
+      "petroleum-engineer": {
+        "title": "Petroleum Engineer",
+        "summary": "Support upstream production optimization and field development planning.",
+        "description": "FDN's Oil & Gas division seeks a Petroleum Engineer to support production operations, reservoir analysis, and field development for offshore and onshore assets.",
+        "departmentLabel": "Oil & Gas",
+        "employmentTypeLabel": "Full-time",
+        "experienceLevelLabel": "Senior Level",
+        "responsibilities": [
+          "Analyze production data and recommend optimization strategies",
+          "Support well planning and completion design",
+          "Conduct reservoir simulation and decline curve analysis",
+          "Prepare technical reports for client and regulatory submissions"
+        ],
+        "requirements": [
+          "7+ years in petroleum/reservoir engineering",
+          "Experience with production optimization and well testing",
+          "Proficiency in reservoir simulation software (Eclipse, CMG, or tNavigator)",
+          "Offshore operations experience preferred"
+        ],
+        "qualifications": [
+          "Bachelor's degree in Petroleum Engineering",
+          "SPE membership preferred"
+        ],
+        "benefits": [
+          "Offshore allowances",
+          "Rotation schedule",
+          "Health & life insurance",
+          "Professional development"
+        ]
+      },
+      "sustainability-consultant": {
+        "title": "Sustainability Consultant",
+        "summary": "Advise clients on ESG strategy, carbon reduction, and renewable energy projects.",
+        "description": "Help organizations navigate the transition to sustainable operations. You will deliver ESG assessments, net-zero roadmaps, and renewable energy feasibility studies.",
+        "departmentLabel": "Sustainability",
+        "employmentTypeLabel": "Full-time",
+        "experienceLevelLabel": "Mid Level",
+        "responsibilities": [
+          "Conduct ESG assessments and carbon footprint analyses",
+          "Develop net-zero roadmaps and sustainability strategies",
+          "Support renewable energy project feasibility and due diligence",
+          "Prepare ESG reporting aligned with GRI, SASB, and TCFD frameworks"
+        ],
+        "requirements": [
+          "4+ years in sustainability consulting or ESG roles",
+          "LEED AP or ISO 14001 Lead Auditor certification preferred",
+          "Strong analytical and report writing skills",
+          "Client-facing presentation experience"
+        ],
+        "qualifications": [
+          "Bachelor's degree in Environmental Science, Engineering, or related field",
+          "Master's in Sustainability is a plus"
+        ],
+        "benefits": [
+          "Impact-driven work",
+          "Green project exposure",
+          "Training budget",
+          "Hybrid work"
+        ]
+      },
+      "devops-engineer": {
+        "title": "DevOps Engineer",
+        "summary": "Build and maintain CI/CD pipelines and cloud infrastructure for enterprise platforms.",
+        "description": "Join our platform engineering team to automate deployments, manage Kubernetes clusters, and ensure 99.9% uptime for mission-critical systems.",
+        "departmentLabel": "Technology",
+        "employmentTypeLabel": "Full-time",
+        "experienceLevelLabel": "Mid Level",
+        "responsibilities": [
+          "Design and maintain CI/CD pipelines (GitHub Actions, Jenkins, or GitLab CI)",
+          "Manage Kubernetes clusters and container orchestration",
+          "Implement infrastructure as code with Terraform and Ansible",
+          "Monitor system performance and implement SRE practices"
+        ],
+        "requirements": [
+          "4+ years in DevOps or platform engineering",
+          "Strong Linux administration and scripting (Bash, Python)",
+          "Experience with Docker, Kubernetes, and cloud platforms",
+          "Familiarity with monitoring tools (Prometheus, Grafana, Datadog)"
+        ],
+        "qualifications": [
+          "CKA or AWS DevOps Engineer certification preferred",
+          "Bachelor's degree in IT or equivalent experience"
+        ],
+        "benefits": [
+          "Fully remote",
+          "Equipment allowance",
+          "Flexible hours",
+          "Learning budget"
+        ]
+      },
+      "business-development-manager": {
+        "title": "Business Development Manager",
+        "summary": "Drive new business growth across government and enterprise sectors in the GCC.",
+        "description": "Identify and pursue strategic opportunities across FDN's ten business divisions. Build relationships with C-suite executives and government decision-makers.",
+        "departmentLabel": "Sales & Business Development",
+        "employmentTypeLabel": "Full-time",
+        "experienceLevelLabel": "Senior Level",
+        "responsibilities": [
+          "Develop and execute business development strategies for assigned sectors",
+          "Build and maintain relationships with key clients and partners",
+          "Lead proposal development and contract negotiations",
+          "Achieve revenue targets and pipeline growth metrics"
+        ],
+        "requirements": [
+          "8+ years in B2B sales or business development in the GCC",
+          "Proven track record closing deals above $5M",
+          "Strong network in government or enterprise sectors",
+          "Excellent presentation and negotiation skills"
+        ],
+        "qualifications": [
+          "MBA or equivalent business degree preferred",
+          "Arabic language skills are a plus"
+        ],
+        "benefits": [
+          "Commission structure",
+          "Company car",
+          "Travel allowance",
+          "Leadership exposure"
+        ]
+      },
+      "graduate-technology-program": {
+        "title": "Graduate Technology Program",
+        "summary": "12-month rotational program for recent graduates in technology and engineering.",
+        "description": "FDN's flagship graduate program offers rotations across cloud, software engineering, AI, and cybersecurity — with mentorship, training, and a fast-track to permanent roles.",
+        "departmentLabel": "Technology",
+        "employmentTypeLabel": "Internship",
+        "experienceLevelLabel": "Entry Level",
+        "responsibilities": [
+          "Complete rotations across 3 technology teams over 12 months",
+          "Contribute to real client projects under senior mentorship",
+          "Participate in FDN Academy certification programs",
+          "Present a capstone project to leadership at program completion"
+        ],
+        "requirements": [
+          "Recent graduate (within 2 years) in Computer Science, Engineering, or IT",
+          "Strong academic record (GPA 3.0+ or equivalent)",
+          "Passion for technology and willingness to learn",
+          "Fluent in English; Arabic is a plus"
+        ],
+        "qualifications": [
+          "Bachelor's degree required",
+          "Internship or project experience preferred"
+        ],
+        "benefits": [
+          "Competitive stipend",
+          "Full training program",
+          "Permanent role pathway",
+          "Mentorship"
+        ]
+      },
+      "hr-business-partner": {
+        "title": "HR Business Partner",
+        "summary": "Partner with business leaders on talent strategy, employee relations, and organizational development.",
+        "description": "Support FDN's 12,000+ workforce as an HR Business Partner. You will advise division leaders on talent management, performance, and employee engagement.",
+        "departmentLabel": "Human Resources",
+        "employmentTypeLabel": "Full-time",
+        "experienceLevelLabel": "Mid Level",
+        "responsibilities": [
+          "Partner with division leaders on workforce planning and talent strategy",
+          "Manage employee relations, performance cycles, and succession planning",
+          "Drive engagement initiatives and organizational development programs",
+          "Ensure compliance with Omani labor law and company policies"
+        ],
+        "requirements": [
+          "5+ years as HR Business Partner or HR Generalist",
+          "CIPD or SHRM certification preferred",
+          "Experience supporting technology or engineering organizations",
+          "Strong interpersonal and conflict resolution skills"
+        ],
+        "qualifications": [
+          "Bachelor's degree in HR, Business, or related field",
+          "GCC HR experience required"
+        ],
+        "benefits": [
+          "People-first culture",
+          "HR leadership exposure",
+          "Training budget",
+          "Health benefits"
+        ]
+      },
+      "site-engineer": {
+        "title": "Site Engineer",
+        "summary": "Supervise on-site construction activities for industrial and infrastructure projects.",
+        "description": "Join FDN's construction team in Oman to oversee daily site operations, quality control, and safety compliance on active project sites.",
+        "departmentLabel": "Construction",
+        "employmentTypeLabel": "Contract",
+        "experienceLevelLabel": "Mid Level",
+        "responsibilities": [
+          "Supervise daily construction activities and subcontractor work",
+          "Conduct quality inspections and prepare daily progress reports",
+          "Ensure compliance with safety regulations and method statements",
+          "Coordinate with project managers on schedule and resource planning"
+        ],
+        "requirements": [
+          "4+ years site engineering experience in construction",
+          "Degree in Civil or Structural Engineering",
+          "NEBOSH or IOSH certification preferred",
+          "Experience with industrial or infrastructure projects"
+        ],
+        "qualifications": [
+          "Bachelor's degree in Civil Engineering",
+          "AutoCAD and BIM literacy"
+        ],
+        "benefits": [
+          "Site allowances",
+          "Accommodation provided",
+          "Contract completion bonus",
+          "Transport"
+        ]
+      },
+      "data-scientist": {
+        "title": "Data Scientist",
+        "summary": "Extract insights from enterprise data and build predictive models for client engagements.",
+        "description": "Work with FDN's AI division to deliver data science solutions for clients in finance, energy, and government sectors across Africa and the Middle East.",
+        "departmentLabel": "AI & Digital",
+        "employmentTypeLabel": "Full-time",
+        "experienceLevelLabel": "Mid Level",
+        "responsibilities": [
+          "Analyze large datasets and develop predictive models",
+          "Create data visualizations and executive dashboards",
+          "Collaborate with engineering teams on model deployment",
+          "Present findings and recommendations to client stakeholders"
+        ],
+        "requirements": [
+          "3+ years in data science or advanced analytics",
+          "Proficiency in Python, SQL, and data visualization tools",
+          "Experience with statistical modeling and machine learning",
+          "Strong communication skills for client presentations"
+        ],
+        "qualifications": [
+          "Master's degree in Data Science, Statistics, or related field",
+          "PhD is a plus for research-oriented roles"
+        ],
+        "benefits": [
+          "Regional hub role",
+          "Client exposure",
+          "Certification support",
+          "Competitive package"
+        ]
+      }
+    }
+  },
+  "servicesUi": {
+    "hero": {
+      "requestConsultation": "Request Consultation",
+      "allServices": "All Services",
+      "imageAlt": "{service} — Future Dimensions National"
+    },
+    "brochure": {
+      "eyebrow": "Brochure",
+      "title": "Explore the service in detail",
+      "description": "Download the official {service} brochure for capabilities, delivery approach, and how we support your operations across Oman.",
+      "download": "Download Brochure",
+      "openFlyer": "Open {service} brochure",
+      "flyerAlt": "{service} promotional brochure",
+      "previewHint": "Click to open full brochure"
+    },
+    "sections": {
+      "overview": {
+        "eyebrow": "Overview",
+        "imageAltOperations": "{service} operations and team",
+        "imageAltDelivery": "{service} project delivery"
+      },
+      "capabilities": {
+        "eyebrow": "Capabilities",
+        "title": "What we deliver"
+      },
+      "benefits": {
+        "eyebrow": "Benefits",
+        "title": "Why partner with FDN"
+      },
+      "industries": {
+        "eyebrow": "Industries Served",
+        "title": "Sector expertise that delivers"
+      },
+      "solutions": {
+        "eyebrow": "Solutions",
+        "title": "Tailored solutions for complex challenges"
+      },
+      "process": {
+        "eyebrow": "Our Process",
+        "title": "How we deliver excellence",
+        "ariaLabel": "Delivery process"
+      },
+      "metrics": {
+        "eyebrow": "Success Metrics",
+        "title": "Results that speak for themselves"
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Frequently asked questions"
+      },
+      "cta": {
+        "eyebrow": "Get Started",
+        "headline": "Ready to explore {service}?",
+        "description": "Connect with our {service} team to discuss your requirements and discover how FDN can deliver results for your organization.",
+        "contact": "Contact Us"
+      }
+    }
+  },
+  "cta": {
+    "getInTouch": "Get in Touch",
+    "partnerHeadline": "Partner with a trusted Omani enterprise",
+    "partnerDescription": "Connect with {company} to explore partnerships and enterprise solutions tailored to your organization.",
+    "meetOurTeam": "Meet Our Team",
+    "requestProposal": "Request Proposal",
+    "bookConsultation": "Book Consultation",
+    "openContactMenu": "Open contact menu",
+    "closeContactMenu": "Close contact menu",
+    "contactOptions": "Contact options"
+  },
+  "projectsUi": {
+    "hero": {
+      "discussSimilarProject": "Discuss a Similar Project"
+    },
+    "listing": {
+      "searchPlaceholder": "Search projects...",
+      "searchAriaLabel": "Search projects",
+      "sortAriaLabel": "Sort projects",
+      "sortNewest": "Newest First",
+      "sortOldest": "Oldest First",
+      "sortAlpha": "Alphabetical",
+      "viewModeAriaLabel": "View mode",
+      "viewGrid": "Grid",
+      "viewList": "List",
+      "filterAriaLabel": "Filter by category",
+      "view": "View",
+      "viewProject": "View Project",
+      "emptyTitle": "No projects match your current filters.",
+      "emptyDescription": "Try adjusting the category or search terms to explore the full portfolio."
+    },
+    "overview": {
+      "eyebrow": "Project Overview",
+      "scopeEyebrow": "Scope",
+      "scopeTitle": "Services Delivered",
+      "galleryEyebrow": "Gallery",
+      "galleryTitle": "Project in pictures",
+      "galleryHint": "Click any image to view fullscreen.",
+      "primaryViewAlt": "{title} — primary view",
+      "meta": {
+        "client": "Client",
+        "industry": "Industry",
+        "location": "Location",
+        "duration": "Duration",
+        "year": "Year"
+      }
+    },
+    "caseStudy": {
+      "challengeEyebrow": "The Challenge",
+      "challengeTitle": "Business challenge",
+      "solutionEyebrow": "Our Solution",
+      "solutionTitle": "FDN solution",
+      "technologyEyebrow": "Technology",
+      "technologyTitle": "Technologies used"
+    },
+    "timeline": {
+      "eyebrow": "Delivery",
+      "title": "Project timeline",
+      "ariaLabel": "Project phases"
+    },
+    "achievements": {
+      "eyebrow": "Impact",
+      "title": "Key achievements"
+    },
+    "extras": {
+      "videoEyebrow": "Media",
+      "videoTitle": "Project video",
+      "videoComingSoon": "Video showcase coming soon — {title}",
+      "downloadsEyebrow": "Resources",
+      "downloadsTitle": "Downloads",
+      "downloadAriaLabel": "Download {title}"
+    },
+    "related": {
+      "eyebrow": "Related Work",
+      "title": "Related projects"
+    },
+    "stats": {
+      "eyebrow": "Portfolio Impact",
+      "title": "Delivering at global scale"
+    },
+    "map": {
+      "eyebrow": "Global Reach",
+      "title": "Projects across the world",
+      "locationsAriaLabel": "Project locations",
+      "more": "+{count} more"
+    }
+  },
+  "careersUi": {
+    "hub": {
+      "eyebrow": "Careers",
+      "title": "Build the future with FDN",
+      "description": "Join an Omani team of innovators shaping technology, energy, and infrastructure across the Sultanate of Oman.",
+      "imageAlt": "FDN team collaboration",
+      "viewOpenRoles": "View Open Roles",
+      "ourCulture": "Our Culture"
+    },
+    "stats": {
+      "eyebrow": "Join FDN",
+      "title": "An Omani team building the future",
+      "labels": {
+        "Established": "Established",
+        "Service Lines": "Service Lines",
+        "Industry Sectors": "Industry Sectors",
+        "Omani Owned": "Omani Owned"
+      }
+    },
+    "culture": {
+      "eyebrow": "Company Culture",
+      "title": "Where innovation meets purpose",
+      "description": "At FDN, culture is not a poster on the wall — it is how we work, grow, and deliver impact every day across Oman.",
+      "galleryEyebrow": "Working Environment",
+      "galleryTitle": "Life in our offices",
+      "galleryAlt": "FDN workplace",
+      "lifeEyebrow": "Life at FDN",
+      "lifeImageAlt": "Life at FDN — team collaboration",
+      "values": {
+        "01": {
+          "title": "Innovation First",
+          "description": "We invest in emerging technologies and empower teams to experiment, iterate, and lead."
+        },
+        "02": {
+          "title": "Global Collaboration",
+          "description": "Diverse teams across Muscat and Oman working as one unified enterprise."
+        },
+        "03": {
+          "title": "Growth & Development",
+          "description": "Continuous learning through FDN Academy, certifications, and leadership programs."
+        },
+        "04": {
+          "title": "Purpose-Driven Impact",
+          "description": "Projects that transform nations, industries, and communities worldwide."
+        }
+      },
+      "lifeAtFdn": {
+        "headline": "Life at FDN",
+        "description": "Join an Omani enterprise where ambition meets opportunity. From our Muscat headquarters to project sites across the Sultanate — FDN offers a career path as dynamic as the industries we serve.",
+        "highlights": [
+          "Hybrid and flexible work arrangements",
+          "Global mobility and international assignments",
+          "Mentorship from industry leaders",
+          "Innovation labs and R&D participation",
+          "Employee resource groups and community initiatives",
+          "Annual global leadership summit"
+        ]
+      }
+    },
+    "benefits": {
+      "eyebrow": "Benefits",
+      "title": "Rewards that go beyond salary",
+      "items": {
+        "compensation": {
+          "title": "Competitive Compensation",
+          "description": "Market-leading salaries with performance bonuses and equity options for senior roles."
+        },
+        "health": {
+          "title": "Health & Wellness",
+          "description": "Comprehensive medical, dental, and vision coverage for you and your family."
+        },
+        "learning": {
+          "title": "Learning & Development",
+          "description": "Annual training budget, certification programs, and FDN Academy access."
+        },
+        "balance": {
+          "title": "Work-Life Balance",
+          "description": "Flexible hours, remote work options, and generous paid time off."
+        },
+        "mobility": {
+          "title": "Global Mobility",
+          "description": "Career opportunities across Muscat, Oman, and the wider GCC region."
+        },
+        "retirement": {
+          "title": "Retirement Planning",
+          "description": "Employer-matched pension and end-of-service benefits."
+        },
+        "family": {
+          "title": "Family Support",
+          "description": "Parental leave, childcare assistance, and family relocation support."
+        },
+        "recognition": {
+          "title": "Recognition Programs",
+          "description": "Employee awards, innovation bonuses, and long-service recognition."
+        }
+      }
+    },
+    "listings": {
+      "eyebrow": "Open Positions",
+      "title": "Find your next role",
+      "positionsCount": "{count, plural, one {# position available} other {# positions available}}",
+      "searchPlaceholder": "Search by title, location, or department...",
+      "searchAriaLabel": "Search jobs",
+      "filterDepartment": "Filter by department",
+      "filterCountry": "Filter by country",
+      "filterEmploymentType": "Filter by employment type",
+      "filterExperience": "Filter by experience level",
+      "allDepartments": "All Departments",
+      "allCountries": "All Countries",
+      "allTypes": "All Types",
+      "allLevels": "All Levels",
+      "viewRole": "View Role",
+      "empty": "No positions match your filters."
+    },
+    "departments": {
+      "eyebrow": "Departments",
+      "title": "Explore by division"
+    },
+    "recruitment": {
+      "eyebrow": "Recruitment Process",
+      "title": "Your journey to joining FDN",
+      "stepsAriaLabel": "Recruitment steps",
+      "steps": {
+        "01": {
+          "title": "Application Submitted",
+          "description": "Your application is received and acknowledged within 48 hours."
+        },
+        "02": {
+          "title": "HR Review",
+          "description": "Our talent team reviews your profile against role requirements."
+        },
+        "03": {
+          "title": "Technical Interview",
+          "description": "Skills assessment and technical discussion with the hiring team."
+        },
+        "04": {
+          "title": "Management Interview",
+          "description": "Culture fit and leadership conversation with department heads."
+        },
+        "05": {
+          "title": "Offer",
+          "description": "Competitive offer package tailored to your experience and market."
+        },
+        "06": {
+          "title": "Hiring",
+          "description": "Welcome aboard — onboarding begins before your first day."
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Employee Stories",
+      "title": "Hear from our team",
+      "prevAriaLabel": "Previous testimonial",
+      "nextAriaLabel": "Next testimonial",
+      "navAriaLabel": "Testimonial navigation",
+      "itemAriaLabel": "Testimonial {index}",
+      "items": {
+        "01": {
+          "name": "Amira Hassan",
+          "role": "Senior Cloud Architect",
+          "department": "Technology",
+          "quote": "FDN gave me the platform to lead cloud transformations across three continents. The learning culture here is unmatched."
+        },
+        "02": {
+          "name": "James Okafor",
+          "role": "Project Director",
+          "department": "Construction",
+          "quote": "From Muscat to field sites across Oman, every project pushes boundaries. FDN trusts its people with real responsibility and real impact."
+        },
+        "03": {
+          "name": "Fatima Al-Rashid",
+          "role": "Cybersecurity Lead",
+          "department": "Cybersecurity",
+          "quote": "Protecting critical infrastructure for nations is meaningful work. FDN invests in cutting-edge tools and continuous training."
+        },
+        "04": {
+          "name": "David Chen",
+          "role": "AI Research Scientist",
+          "department": "AI & Digital",
+          "quote": "The AI division operates at the frontier of enterprise innovation. I've published research and deployed production models — all at FDN."
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Frequently asked questions",
+      "items": {
+        "01": {
+          "question": "How long does the recruitment process take?",
+          "answer": "Typically 3–4 weeks from application to offer, depending on the role and location. We keep candidates informed at every stage."
+        },
+        "02": {
+          "question": "Do you offer visa sponsorship?",
+          "answer": "Yes. FDN sponsors work visas and relocation for qualified international candidates across our operating countries."
+        },
+        "03": {
+          "question": "Can I apply for multiple positions?",
+          "answer": "Absolutely. Submit separate applications for each role that matches your skills and interests."
+        },
+        "04": {
+          "question": "What is the interview process like?",
+          "answer": "Our process includes HR screening, a technical or competency interview, and a management interview. Senior roles may include an additional leadership panel."
+        },
+        "05": {
+          "question": "Do you hire remote employees?",
+          "answer": "Yes. Several roles offer remote or hybrid arrangements, particularly in technology and corporate functions."
+        },
+        "06": {
+          "question": "What graduate programs are available?",
+          "answer": "FDN runs annual graduate and internship programs across all divisions. Check our internships category or contact careers@fdn.org."
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "Contact HR",
+      "title": "Ready to join FDN?",
+      "description": "Our talent team is here to help. Reach out for questions about roles, the application process, or working at FDN.",
+      "viewOpenRoles": "View Open Roles"
+    },
+    "application": {
+      "breadcrumb": "Apply",
+      "eyebrow": "Careers",
+      "title": "Submit your application",
+      "description": "Complete the form below to apply for a role at FDN. Our HR team reviews every application carefully.",
+      "imageAlt": "Apply to FDN"
+    },
+    "jobHero": {
+      "imageAlt": "{title} at FDN",
+      "applyNow": "Apply Now",
+      "viewDetails": "View Details"
+    },
+    "jobDetails": {
+      "overviewEyebrow": "Role Overview",
+      "overviewTitle": "About this role",
+      "responsibilities": "Responsibilities",
+      "requirements": "Requirements",
+      "qualifications": "Qualifications",
+      "benefits": "Benefits",
+      "companyEyebrow": "Company Overview",
+      "companyTitle": "About {company}",
+      "companyParagraph1": "{legalName} is a proudly Omani enterprise delivering integrated industrial, energy, infrastructure, and operational support solutions across the Sultanate of Oman.",
+      "companyParagraph2": "Join a team of skilled professionals committed to excellence, integrity, and impact — from facility management and oil & gas field support to training, technology, and sustainability."
+    },
+    "relatedJobs": {
+      "eyebrow": "Related Roles",
+      "title": "You might also like",
+      "viewRole": "View Role →"
+    },
+    "filters": {
+      "departments": {
+        "technology": "Technology",
+        "ai-digital": "AI & Digital",
+        "cybersecurity": "Cybersecurity",
+        "construction": "Construction",
+        "oil-gas": "Oil & Gas",
+        "sustainability": "Sustainability",
+        "operations": "Operations",
+        "finance": "Finance",
+        "hr": "Human Resources",
+        "sales": "Sales & Business Development"
+      },
+      "employmentTypes": {
+        "full-time": "Full-time",
+        "contract": "Contract",
+        "internship": "Internship"
+      },
+      "experienceLevels": {
+        "entry": "Entry Level",
+        "mid": "Mid Level",
+        "senior": "Senior Level",
+        "executive": "Executive"
+      }
+    }
+  },
+  "mediaUi": {
+    "news": {
+      "eyebrow": "News & Media",
+      "title": "Insights that shape industries",
+      "description": "Stay informed with the latest news, announcements, and thought leadership from FDN across technology, energy, construction, and sustainability.",
+      "imageAlt": "FDN news and media center",
+      "browseLatest": "Browse Latest",
+      "featured": "Featured"
+    },
+    "listing": {
+      "defaultTitle": "Latest Articles",
+      "eyebrow": "News",
+      "articlesCount": "{count, plural, one {# article} other {# articles}}",
+      "searchPlaceholder": "Search articles...",
+      "searchAriaLabel": "Search articles",
+      "filterCategory": "Filter by category",
+      "filterTag": "Filter by tag",
+      "filterDate": "Filter by date",
+      "allCategories": "All Categories",
+      "allTags": "All Tags",
+      "allTime": "All Time",
+      "last30Days": "Last 30 Days",
+      "last90Days": "Last 90 Days",
+      "lastYear": "Last Year",
+      "empty": "No articles match your filters.",
+      "sidebarAriaLabel": "Popular and trending articles",
+      "trending": "Trending",
+      "popular": "Popular",
+      "categoriesAriaLabel": "Article categories"
+    },
+    "article": {
+      "minRead": "{minutes} min read",
+      "share": "Share",
+      "shareOn": "Share on {platform}",
+      "downloadPdf": "Download PDF",
+      "video": "Video",
+      "videoTitle": "Video: {title}",
+      "gallery": "Gallery",
+      "contents": "Contents",
+      "relatedEyebrow": "Related",
+      "relatedTitle": "Related Articles",
+      "navAriaLabel": "Article navigation",
+      "previous": "Previous",
+      "next": "Next",
+      "tocAriaLabel": "Table of contents"
+    },
+    "newsletter": {
+      "eyebrow": "Newsletter",
+      "title": "Stay informed",
+      "description": "Get the latest news, insights, and event invitations delivered to your inbox.",
+      "ariaLabel": "Newsletter subscription",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "your@email.com",
+      "subscribe": "Subscribe",
+      "subscribing": "Subscribing...",
+      "confirming": "Confirming your subscription...",
+      "successTitle": "You're subscribed!",
+      "successDescription": "Thank you for subscribing. You'll receive the latest news and insights from FDN.",
+      "invalidEmail": "Please enter a valid email address"
+    },
+    "press": {
+      "eyebrow": "Press Room",
+      "title": "Media resources and press releases",
+      "description": "Access official announcements, brand assets, and media contacts for journalists and partners.",
+      "imageAlt": "FDN press room",
+      "releasesEyebrow": "Press Releases",
+      "releasesTitle": "Latest announcements",
+      "downloadPdf": "Download PDF",
+      "kitEyebrow": "Press Kits",
+      "kitTitle": "Brand assets & downloads",
+      "contactsEyebrow": "Media Contacts",
+      "contactsTitle": "Get in touch"
+    },
+    "events": {
+      "eyebrow": "Events",
+      "title": "Connect with FDN",
+      "description": "Conferences, workshops, webinars, and executive briefings across the globe.",
+      "imageAlt": "FDN corporate events",
+      "upcomingEyebrow": "Upcoming",
+      "upcomingTitle": "Upcoming Events",
+      "viewModeAriaLabel": "View mode",
+      "grid": "Grid",
+      "calendar": "Calendar",
+      "pastEyebrow": "Past Events",
+      "pastTitle": "Event archive",
+      "upcoming": "Upcoming",
+      "past": "Past",
+      "register": "Register",
+      "playVideo": "Play video: {title}"
+    },
+    "publications": {
+      "eyebrow": "Publications",
+      "title": "Reports, whitepapers & resources",
+      "description": "Download FDN's latest reports, whitepapers, brochures, and corporate publications.",
+      "imageAlt": "FDN publications library",
+      "libraryEyebrow": "Library",
+      "libraryTitle": "Publications",
+      "downloadPdf": "Download PDF",
+      "pages": "{count} pages",
+      "types": {
+        "all": "All",
+        "annualReport": "Annual Reports",
+        "report": "Reports",
+        "whitepaper": "Whitepapers",
+        "brochure": "Brochures",
+        "companyProfile": "Company Profile"
+      }
+    },
+    "insights": {
+      "eyebrow": "Insights",
+      "title": "Thought leadership & analysis",
+      "description": "Expert perspectives on AI, technology, cybersecurity, energy, construction, and digital transformation.",
+      "imageAlt": "FDN insights and thought leadership",
+      "topicsAriaLabel": "Insight topics",
+      "allTopics": "All Topics",
+      "allInsights": "All Insights",
+      "topicInsights": "{topic} Insights"
+    },
+    "gallery": {
+      "eyebrow": "Media Gallery",
+      "title": "Photos & videos",
+      "description": "Explore FDN's offices, events, projects, and team through our media gallery.",
+      "imageAlt": "FDN media gallery",
+      "photosEyebrow": "Photos",
+      "photosTitle": "Photo Gallery",
+      "videosEyebrow": "Videos",
+      "videosTitle": "Video Library",
+      "gridTitle": "FDN Media Gallery",
+      "categories": {
+        "all": "All",
+        "office": "Offices",
+        "events": "Events",
+        "projects": "Projects",
+        "team": "Team"
+      }
+    }
+  },
+  "contactUi": {
+    "hub": {
+      "eyebrow": "Contact",
+      "title": "Let's build something extraordinary together",
+      "description": "Connect with FDN's global team. Whether you're exploring a partnership, requesting a proposal, or seeking support — we're here to help.",
+      "imageAlt": "FDN corporate headquarters reception",
+      "requestProposal": "Request Proposal",
+      "bookConsultation": "Book Consultation",
+      "mapEyebrow": "Global Map",
+      "mapTitle": "Find an office near you",
+      "loadingMap": "Loading map..."
+    },
+    "methods": {
+      "eyebrow": "Reach Us",
+      "title": "Choose your preferred contact method",
+      "callNow": "Call Now",
+      "sendEmail": "Send Email",
+      "openWhatsapp": "Open WhatsApp"
+    },
+    "hours": {
+      "eyebrow": "Availability",
+      "defaultTitle": "Business Hours"
+    },
+    "departments": {
+      "eyebrow": "Departments",
+      "title": "Find the right team for your inquiry",
+      "head": "Head: {name}"
+    },
+    "offices": {
+      "hub": {
+        "eyebrow": "Offices",
+        "title": "A global network of excellence",
+        "description": "Headquartered in Muscat, Oman — FDN delivers building management, facility management, and property services across the Sultanate.",
+        "imageAlt": "FDN global office network",
+        "browseOffices": "Browse Offices",
+        "mapEyebrow": "Interactive Map",
+        "mapTitle": "Explore our locations"
+      },
+      "directory": {
+        "eyebrow": "Global Presence",
+        "title": "Our offices worldwide",
+        "allOffices": "All Offices",
+        "viewOffice": "View Office",
+        "categories": {
+          "hq": "Headquarters",
+          "regional": "Regional Offices",
+          "international": "International Offices"
+        }
+      },
+      "detail": {
+        "loadingMap": "Loading map...",
+        "getDirections": "Get Directions",
+        "emailOffice": "Email Office",
+        "exteriorAlt": "{name} exterior",
+        "contactEyebrow": "Contact Details",
+        "contactTitle": "Office Information",
+        "leadershipEyebrow": "Leadership",
+        "leadershipTitle": "Management Contact",
+        "galleryEyebrow": "Gallery",
+        "galleryTitle": "Office Gallery",
+        "locationEyebrow": "Location",
+        "locationTitle": "Interactive Map",
+        "nearbyEyebrow": "Nearby",
+        "nearbyTitle": "Nearby Landmarks",
+        "directionsEyebrow": "Directions",
+        "directionsTitle": "How to Get Here",
+        "openInMaps": "Open in Google Maps",
+        "cityHours": "{city} Business Hours",
+        "fields": {
+          "address": "Address",
+          "phone": "Phone",
+          "email": "Email",
+          "whatsapp": "WhatsApp"
+        }
+      }
+    },
+    "partners": {
+      "eyebrow": "Partners",
+      "title": "Building the future through strategic alliances",
+      "description": "FDN partners with world-class organizations across technology, government, and academia to deliver transformative solutions.",
+      "imageAlt": "FDN partnership collaboration",
+      "becomePartner": "Become a Partner",
+      "partnersEyebrow": "Our Partners",
+      "partnersTitle": "Trusted alliances worldwide",
+      "benefitsEyebrow": "Partner Benefits",
+      "benefitsTitle": "Why partner with FDN",
+      "applyEyebrow": "Apply",
+      "applyTitle": "Become a Partner",
+      "applyDescription": "Submit your partnership application and our alliances team will be in touch.",
+      "categories": {
+        "strategic": "Strategic Partners",
+        "technology": "Technology Partners",
+        "government": "Government Partners",
+        "academic": "Academic Partners"
+      }
+    },
+    "investors": {
+      "eyebrow": "Investors",
+      "title": "Investing in tomorrow's infrastructure",
+      "description": "FDN delivers consistent growth across diversified sectors — technology, energy, construction, and sustainable infrastructure — with a commitment to long-term shareholder value.",
+      "imageAlt": "FDN investor relations",
+      "viewDocuments": "View Documents",
+      "overviewEyebrow": "Corporate Overview",
+      "overviewTitle": "A diversified global enterprise",
+      "overviewText": "{legalName} is a proudly Omani company established in 2025, delivering integrated solutions in oil & gas field support, training, infrastructure, technology, sustainability, HSE, and operational readiness across the Sultanate of Oman.",
+      "stats": {
+        "countries": "Countries",
+        "employees": "Employees",
+        "projects": "Projects Delivered",
+        "revenue": "Revenue Growth"
+      },
+      "opportunitiesEyebrow": "Opportunities",
+      "opportunitiesTitle": "Investment opportunities",
+      "downloadsEyebrow": "Downloads",
+      "downloadsTitle": "Financial documents",
+      "downloadsNote": "Placeholder documents for demonstration. Connect to your document management system for production use.",
+      "table": {
+        "document": "Document",
+        "type": "Type",
+        "year": "Year",
+        "size": "Size",
+        "download": "Download",
+        "downloadAriaLabel": "Download {title}"
+      },
+      "contactEyebrow": "Contact",
+      "contactTitle": "Investor relations",
+      "contactDescription": "For institutional investors, analysts, and shareholder inquiries, contact our Investor Relations team at {email} or use the form below."
+    },
+    "faq": {
+      "imageAlt": "FDN FAQ support",
+      "heroTitle": "Answers to your questions",
+      "heroDescription": "Find quick answers about FDN's services, projects, careers, partnerships, and investor relations.",
+      "searchEyebrow": "Search",
+      "searchTitle": "How can we help?",
+      "searchLabel": "Search FAQ",
+      "searchPlaceholder": "Search questions...",
+      "categoriesAriaLabel": "FAQ categories",
+      "empty": "No questions match your search. Try different keywords or browse all categories."
+    },
+    "cta": {
+      "eyebrow": "Start a Conversation",
+      "title": "Ready to transform your next project?",
+      "description": "Whether you need a proposal, consultation, or partnership discussion — our team is here to help."
+    }
+  },
+  "forms": {
+    "common": {
+      "select": "Select",
+      "required": "Required",
+      "validEmailRequired": "Valid email required",
+      "back": "Back",
+      "continue": "Continue",
+      "backToContact": "Back to Contact",
+      "returnHome": "Return Home",
+      "stepOf": "Step {current} of {total}",
+      "formProgress": "Form progress"
+    },
+    "consultation": {
+      "heroEyebrow": "Consultation",
+      "heroTitle": "Meet with our subject matter experts",
+      "heroDescription": "Book a complimentary consultation to explore how FDN can address your technology, infrastructure, or transformation challenges.",
+      "heroImageAlt": "Request consultation meeting",
+      "eyebrow": "Request Consultation",
+      "title": "Schedule a meeting with our experts",
+      "successTitle": "Consultation Requested",
+      "successDescription": "Thank you, {name}. We've received your consultation request for {date} at {time}. Our team will confirm your appointment within 24 hours.",
+      "submit": "Request Consultation",
+      "steps": {
+        "service": "Service",
+        "meeting": "Meeting",
+        "schedule": "Schedule",
+        "review": "Review"
+      },
+      "fields": {
+        "fullName": "Full Name *",
+        "email": "Email *",
+        "phone": "Phone",
+        "company": "Company",
+        "serviceRequired": "Service Required *",
+        "selectService": "Select service",
+        "meetingType": "Meeting Type *",
+        "selectType": "Select type",
+        "meetingLocation": "Meeting Location *",
+        "selectLocation": "Select location",
+        "additionalNotes": "Additional Notes",
+        "preferredDate": "Preferred Date *",
+        "preferredTime": "Preferred Time *",
+        "selectTime": "Select time"
+      },
+      "review": {
+        "name": "Name",
+        "email": "Email",
+        "service": "Service",
+        "meetingType": "Meeting Type",
+        "location": "Location",
+        "date": "Date",
+        "time": "Time"
+      }
+    },
+    "rfp": {
+      "heroEyebrow": "RFP",
+      "heroTitle": "Request a tailored proposal",
+      "heroDescription": "Tell us about your project and our business development team will craft a comprehensive proposal within 3–5 business days.",
+      "heroImageAlt": "Request for proposal",
+      "eyebrow": "Request for Proposal",
+      "title": "Submit your project details",
+      "successTitle": "Proposal Request Submitted",
+      "successDescription": "Thank you, {name}. Our business development team will review your proposal request and respond within 3–5 business days.",
+      "submit": "Submit Request",
+      "steps": {
+        "company": "Company",
+        "project": "Project",
+        "budgetTimeline": "Budget & Timeline",
+        "attachments": "Attachments",
+        "contact": "Contact",
+        "review": "Review"
+      },
+      "fields": {
+        "companyName": "Company Name *",
+        "companySize": "Company Size",
+        "website": "Website",
+        "contactName": "Contact Name *",
+        "email": "Email",
+        "projectTitle": "Project Title *",
+        "industry": "Industry *",
+        "selectIndustry": "Select industry",
+        "projectDescription": "Project Description *",
+        "budgetRange": "Budget Range *",
+        "selectBudget": "Select budget",
+        "timeline": "Timeline *",
+        "timelinePlaceholder": "e.g. Q3 2026",
+        "attachments": "Attachments (optional)",
+        "attachmentsHint": "PDF, DOC, DOCX, PPT up to 25MB each",
+        "phoneNumber": "Phone Number",
+        "preferredContact": "Preferred Contact Method",
+        "phone": "Phone",
+        "whatsapp": "WhatsApp"
+      },
+      "review": {
+        "company": "Company",
+        "contact": "Contact",
+        "email": "Email",
+        "project": "Project",
+        "industry": "Industry",
+        "budget": "Budget",
+        "timeline": "Timeline",
+        "preferredContact": "Preferred Contact"
+      }
+    },
+    "application": {
+      "eyebrow": "Apply",
+      "applyFor": "Apply for {title}",
+      "submitApplication": "Submit your application",
+      "submit": "Submit Application",
+      "stepsAriaLabel": "Application steps",
+      "steps": {
+        "personal": "Personal",
+        "education": "Education",
+        "experience": "Experience",
+        "skills": "Skills",
+        "links": "Links",
+        "coverLetter": "Cover Letter",
+        "uploads": "Uploads",
+        "review": "Review"
+      },
+      "legends": {
+        "personal": "Personal information",
+        "education": "Education",
+        "workExperience": "Work experience",
+        "skillsAndLanguages": "Skills and languages",
+        "professionalLinks": "Professional links",
+        "coverLetter": "Cover letter",
+        "fileUploads": "File uploads"
+      },
+      "fields": {
+        "position": "Position",
+        "selectPosition": "Select a position",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "email": "Email",
+        "phone": "Phone",
+        "country": "Country",
+        "city": "City",
+        "institution": "Institution",
+        "degree": "Degree",
+        "year": "Year",
+        "company": "Company",
+        "role": "Role",
+        "duration": "Duration",
+        "description": "Description",
+        "skills": "Skills",
+        "languages": "Languages",
+        "certifications": "Certifications",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "websitePortfolio": "Website / Portfolio URL",
+        "coverLetter": "Cover letter"
+      },
+      "placeholders": {
+        "duration": "e.g. Jan 2020 – Present",
+        "skills": "e.g. Python, AWS, Project Management",
+        "languages": "e.g. English (Fluent), Arabic (Native)",
+        "certifications": "e.g. AWS Solutions Architect, PMP",
+        "linkedin": "https://linkedin.com/in/...",
+        "github": "https://github.com/...",
+        "website": "https://...",
+        "coverLetter": "Tell us why you're a great fit for this role..."
+      },
+      "actions": {
+        "addEducation": "+ Add education",
+        "addExperience": "+ Add experience"
+      },
+      "uploads": {
+        "cv": "CV / Resume",
+        "coverLetter": "Cover Letter",
+        "certificates": "Certificates",
+        "portfolio": "Portfolio",
+        "fileHint": "({extensions}, max {maxMb}MB)"
+      },
+      "errors": {
+        "cvRequired": "CV is required",
+        "invalidFileType": "Invalid file type. Allowed: {extensions}",
+        "fileTooLarge": "File exceeds {maxMb}MB limit"
+      },
+      "review": {
+        "title": "Review your application",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "position": "Position",
+        "cv": "CV",
+        "notUploaded": "Not uploaded"
+      },
+      "success": {
+        "title": "Application submitted",
+        "description": "Thank you, {firstName}. Our HR team will review your application and contact you within 5–7 business days.",
+        "descriptionWithJob": "Thank you, {firstName}. Our HR team will review your application for {jobTitle} and contact you within 5–7 business days.",
+        "backToCareers": "Back to Careers"
+      }
+    },
+    "partner": {
+      "successTitle": "Application Submitted",
+      "successDescription": "Our alliances team will review your application and respond within 5 business days.",
+      "companyName": "Company Name *",
+      "contactName": "Contact Name *",
+      "email": "Email *",
+      "partnershipType": "Partnership Type *",
+      "aboutOrganization": "Tell us about your organization",
+      "submit": "Submit Application"
+    },
+    "investor": {
+      "successTitle": "Message Sent",
+      "successDescription": "Our Investor Relations team will respond within 2 business days.",
+      "fullName": "Full Name *",
+      "email": "Email *",
+      "institution": "Institution / Company",
+      "message": "Message *",
+      "submit": "Contact Investor Relations"
+    }
+  }
+}

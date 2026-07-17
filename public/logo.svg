@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" fill="none" role="img" aria-label="FDN">
+  <rect x="1" y="6" width="36" height="32" rx="8" fill="#FAFAF8" stroke="#E8E8E8" stroke-width="1"/>
+  <path d="M11 16h18v2.5H11V16zm0 5.5h14v2.5H11v-2.5zm0 5.5h18v2.5H11V27z" fill="#1A1A1A"/>
+  <rect x="11" y="34" width="18" height="1.5" rx="0.75" fill="#C6A96B"/>
+  <text x="48" y="29" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="400" fill="#1A1A1A" letter-spacing="0.14em">FDN</text>
+  <line x1="48" y1="36" x2="108" y2="36" stroke="#C6A96B" stroke-width="0.75" opacity="0.6"/>
+</svg>
